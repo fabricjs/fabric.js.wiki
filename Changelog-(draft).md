@@ -92,5 +92,6 @@ BACK INCOMPATIBILITY: removed 'allOnTop' parameter from fabric.StaticCanvas.rend
 - Improvement: Better look to iText decoration shadows. [#2808](https://github.com/kangax/fabric.js/pull/2808)
 - Improvement: New text shadow export to SVG. [#2827](https://github.com/kangax/fabric.js/pull/2827)
 - fix: location of optimized 1x1 rects. [#2817](https://github.com/kangax/fabric.js/pull/2817)
+- fix: TextBox handling of consecutive spaces. [#2852](https://github.com/kangax/fabric.js/pull/2852)
 
 ### 1.5.0
