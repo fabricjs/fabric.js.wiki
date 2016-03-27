@@ -93,5 +93,6 @@ BACK INCOMPATIBILITY: removed 'allOnTop' parameter from fabric.StaticCanvas.rend
 - Improvement: New text shadow export to SVG. [#2827](https://github.com/kangax/fabric.js/pull/2827)
 - fix: location of optimized 1x1 rects. [#2817](https://github.com/kangax/fabric.js/pull/2817)
 - fix: TextBox handling of consecutive spaces. [#2852](https://github.com/kangax/fabric.js/pull/2852)
-
+- fix: Respect shadow in svg export of flipped objects. [#2854](https://github.com/kangax/fabric.js/pull/2854)
+- fix: Check presence of style for textBox in svg export. [#2853](https://github.com/kangax/fabric.js/pull/2853)
 ### 1.5.0
