@@ -86,3 +86,11 @@ By changing canvas `selection` property:
 ```javascript
 canvas.selection = false;
 ```
+
+## How can I increase the selectable (clickable) area of an object?
+
+Increase the `padding` property, which in turn enlarges the bounding box:
+
+```javascript
+circle.set('padding', 10);
+```
