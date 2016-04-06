@@ -14,10 +14,14 @@ canvas.item(1); // second item
 Using `fabric.Object#set` method or one of the set* methods — `setFill`, `setWidth`, `setHeight`, `setOpacity`, etc.
 
 ```javascript
+// changing dimension
 rect.set('width', 100).set('height', 50);
 // or
 rect.set({ width: 100, height: 50 });
-// or
+// update the bounding rect after changing dimension
+rect.setCoords();
+
+// other properties
 rect.setFill('red');
 rect.setOpacity(0.5);
 ```
