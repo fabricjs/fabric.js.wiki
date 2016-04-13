@@ -42,10 +42,10 @@ Feel free to add your own!
 * **designapp.io** - [High quality logo design and brand design solution.](https://designapp.io)
 * **RealisticDropcard** - [Make custom dollar bills](http://www.realisticdropcard.com)
 * **Signomatic** - [Design a Custom Sign Online](http://www.signomatic.eu)
-* **#MambaDay** - [] (http://web.nike.com/kobemamba/index.html)
 * **Straight Outta Somewhere** - [http://straightouttasomewhere.com/] (http://www.straightouttasomewhere.com/)
 * **#MambaDay** - [http://web.nike.com/kobemamba] (http://web.nike.com/kobemamba/index.html)
 * **Equinox - Who are you?** [https://whoareyou.equinox.com/] (https://whoareyou.equinox.com/)
+
 ### Games
 
 * **Falsy Values Tetris** — [Tetris game themed as Falsy Values conference](http://blog.end3r.com/stuff/falsyvalues/fabrictetris/tetris.html)
