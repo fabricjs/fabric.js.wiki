@@ -2,7 +2,7 @@ This is a list of sites/apps/games using Fabric.js as well as user-submitted exa
 
 Feel free to add your own!
 
-### Sites/apps
+### Sites/Apps
 * **http://easel.inventables.com/** - [The easiest 3D carving software, free.] (http://easel.inventables.com)
 * **https://www.techforcepro.com** - [Security System floor plan editor](https://www.techforcepro.com)
 * **https://www.ontwerpeencase.nl** -  [Personalize your own phone case or tablet cover with photo or logo!] (https://www.ontwerpeencase.nl)
@@ -42,7 +42,10 @@ Feel free to add your own!
 * **designapp.io** - [High quality logo design and brand design solution.](https://designapp.io)
 * **RealisticDropcard** - [Make custom dollar bills](http://www.realisticdropcard.com)
 * **Signomatic** - [Design a Custom Sign Online](http://www.signomatic.eu)
-
+* **#MambaDay** - [] (http://web.nike.com/kobemamba/index.html)
+* **Straight Outta Somewhere** - [http://straightouttasomewhere.com/] (http://www.straightouttasomewhere.com/)
+* **#MambaDay** - [http://web.nike.com/kobemamba] (http://web.nike.com/kobemamba/index.html)
+* **Equinox - Who are you?** [https://whoareyou.equinox.com/] (https://whoareyou.equinox.com/)
 ### Games
 
 * **Falsy Values Tetris** — [Tetris game themed as Falsy Values conference](http://blog.end3r.com/stuff/falsyvalues/fabrictetris/tetris.html)
