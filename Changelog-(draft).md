@@ -10,6 +10,7 @@
 - Fix: Do not clear contextTop on drawingMode, to allow drawing over animations [#2895](https://github.com/kangax/fabric.js/pull/2895)
 - Change the dependencies to optional. Allow npm to continue installing if nodecanvas installation fail.[#2901](https://github.com/kangax/fabric.js/pull/2901)
 - Fix: Check again the target on mouseup [#2902](https://github.com/kangax/fabric.js/pull/2902)
+- Fix: On perPixelTargetFind detect corners only if target is active [#2903](https://github.com/kangax/fabric.js/pull/2903)
 
 
 ### 1.6.0
