@@ -13,6 +13,7 @@
 - Fix: On perPixelTargetFind detect corners only if target is active [#2903](https://github.com/kangax/fabric.js/pull/2903)
 - Improvement: Add canvas mouseout event listener [#2907](https://github.com/kangax/fabric.js/pull/2907)
 - Improvement: Make small object draggable easier [#2907](https://github.com/kangax/fabric.js/pull/2907)
+- Improvement: Use sendToBack, bringToFront, bringForward, sendBackwards for multiple selections [#2908](https://github.com/kangax/fabric.js/pull/2908)
 
 ### 1.6.0
 
