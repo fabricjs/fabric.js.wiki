@@ -3,6 +3,7 @@
 - Fix: restore canvas properties on loadFromJSON with includeProperties. [#2921](https://github.com/kangax/fabric.js/pull/2921)
 - Fix: Allow hoverCursor on non selectable objects, moveCursor does not appear if the object is not moveable.
 Added object.moveCursor to specify a cursor for moving per object. [#2924](https://github.com/kangax/fabric.js/pull/2924)
+- Fix: Add missing stroke.live translation, allow gradientTransform for dashed line. [#2926](https://github.com/kangax/fabric.js/pull/2926)
 
 ### 1.6.1
 
