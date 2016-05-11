@@ -13,6 +13,7 @@ Feel free to add your own!
 * **13thandmars.com** — [Nice Planet, Killer t-shirts - best crowdfunding t-shirts site](http://13thandmars.com/)
 * **productsdesignercanvas.com** — [HTML5 Online Product Designer Tool for Magento](http://productsdesignercanvas.com)
 * **Printio.ru** — [Interactive apparel design editor](http://printio.ru/tees/new/)
+* **tendedapp.com** — [Garden software for designing and tracking one's growing](https://www.tendedapp.com)
 * **memoriallabs.com** - [Create beautiful memorial stones through Memorial Lab's Monument Designer](http://demo.memoriallabs.com)
 * **Foto Cover** — [Create your custom smartphone or tablet cover](http://fotocover.be)
 * **digitalsignage.com** — [World's most popular Free Digital Signage service] http://digitalsignage.com)
