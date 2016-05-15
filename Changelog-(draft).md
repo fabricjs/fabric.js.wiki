@@ -1,3 +1,6 @@
+### 1.6.3
+
+
 ### 1.6.2
 
 - Fix: restore canvas properties on loadFromJSON with includeProperties. [#2921](https://github.com/kangax/fabric.js/pull/2921)
