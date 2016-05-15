@@ -16,6 +16,8 @@ Added object.moveCursor to specify a cursor for moving per object. [#2924](https
 - Fix: Behaviour of image with filters with resize effects and Object to/from json [#2954](https://github.com/kangax/fabric.js/pull/2954)
 - Fix: Svg export should not output color notation in rgba format [#2955](https://github.com/kangax/fabric.js/pull/2955)
 - Fix: minScaleLimit rounding bug [#2964](https://github.com/kangax/fabric.js/pull/2964)
+- Fix: Itext spacing in justify mode bug [#2971](https://github.com/kangax/fabric.js/pull/2971)
+- Fix: Object.toDataUrl export when some window.devicepixelRatio is present (retina or browser zoom) [#2972](https://github.com/kangax/fabric.js/pull/2972)
 
 
 ### 1.6.1
