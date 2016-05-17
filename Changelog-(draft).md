@@ -1,4 +1,5 @@
 ### 1.6.3
+- Improvement: Use reviver callback for background and overlay image when doing svg export. [#2975](https://github.com/kangax/fabric.js/pull/2975)
 
 
 ### 1.6.2
