@@ -4,7 +4,7 @@
 - Improvement: Correct the calculation of text boundingbox. Improves svg import [#2992](https://github.com/kangax/fabric.js/pull/2992)
 - Added: Export id property to SVG [#2993](https://github.com/kangax/fabric.js/pull/2993)
 - Improvement: Call the callback on loadSvgFromURL on failed xml load with null agument [#2994](https://github.com/kangax/fabric.js/pull/2994)
-
+- Improvement: Clear only the Itext area on contextTop during cursor animation [#2996](https://github.com/kangax/fabric.js/pull/2996)
 
 ### 1.6.2
 
