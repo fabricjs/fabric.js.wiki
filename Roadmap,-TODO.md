@@ -1,11 +1,14 @@
+- [ ] Object cache (for performance)
+- [ ] WebGL filtering for images
+- [ ] Filtering for normal objects
 - [ ] Promises
-- [ ] Object skewing
-- [ ] WebGL renderer
+- [x] Object skewing
 - [ ] Support for multiple layers (for performance)
 - [ ] Support for re-rendering only changed part of a screen (for performance)
 - [ ] Curved text
 - [ ] Text word-spacing, letter-spacing
 - [ ] Stamp tool [like here](https://sketch.io/sketchpad/)
+- [ ] WebGL renderer
 - [x] Color animation
 - [x] [semver](http://semver.org/)
 - [x] Correct path bounding box
