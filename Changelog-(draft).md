@@ -34,7 +34,7 @@ Added object.moveCursor to specify a cursor for moving per object. [#2924](https
 - Fix: minScaleLimit rounding bug [#2964](https://github.com/kangax/fabric.js/pull/2964)
 - Fix: Itext spacing in justify mode bug [#2971](https://github.com/kangax/fabric.js/pull/2971)
 - Fix: Object.toDataUrl export when some window.devicepixelRatio is present (retina or browser zoom) [#2972](https://github.com/kangax/fabric.js/pull/2972)
-
+- Improvement: Added methods to center in viewport [#3044](https://github.com/kangax/fabric.js/pull/3044)
 
 ### 1.6.1
 
