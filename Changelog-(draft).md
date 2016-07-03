@@ -19,7 +19,7 @@
 - Fix: Fixed selectionBacgroundColor with viewport transform. [#3057](https://github.com/kangax/fabric.js/pull/3057)
 - Improvement: Correctly render the cursor with viewport scaling, improved the cursor centering. [#3057](https://github.com/kangax/fabric.js/pull/3057)
 - Fix: Use canvas zoom and pan when using is target transparent. [#2980](https://github.com/kangax/fabric.js/pull/2980)
-
+- Improvement: Added additional methods to center object on canvas. [#3044](https://github.com/kangax/fabric.js/pull/3044)
 
 ### 1.6.2
 
