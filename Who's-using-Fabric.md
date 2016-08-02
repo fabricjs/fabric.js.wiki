@@ -59,3 +59,4 @@ Feel free to add your own!
 
 ### Demo
 * **Image Segmentation / Background Removal** [Image Eraser](http://www.eraseimage.com/) - An open source angular app that allows use to remove backgrounds from images and perform segmentation inside browser using FabricJS and Superpixel algorithms.
+* **Vector Image Editor** [Fabric.js Editor](https://github.com/danielktaylor/fabric-js-editor) - open source demo project using Fabric.js to build an image editor
