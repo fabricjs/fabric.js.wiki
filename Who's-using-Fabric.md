@@ -49,6 +49,7 @@ Feel free to add your own!
 * **#MambaDay** - [http://web.nike.com/kobemamba] (http://web.nike.com/kobemamba/index.html)
 * **Equinox - Who are you?** [https://whoareyou.equinox.com/] (https://whoareyou.equinox.com/)
 * **Geckos** - A card editor [http://www.github.com/gulix/geckos](http://www.github.com/gulix/geckos)
+* **IXXI** - Wall decoration platform [http://create.ixxidesign.com](http://create.ixxidesign.com)
 
 ### Games
 
