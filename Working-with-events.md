@@ -1,8 +1,10 @@
-See [event inspector demo](http://fabricjs.com/events).
+## Introduction
 
-Fabric exposes a number of events to allow for extensibility and decoupled functionality. To subscribe to events of particular canvas instance, use its `on` method. If you wish to fire an event on a canvas, use its `fire` method. 
+Fabric exposes a number of events to allow for extensibility and decoupled functionality. To subscribe to events of a particular canvas instance, use its `on` method. If you wish to fire an event on a canvas, use its `trigger` method. The same goes for instances of fabric.Object.
 
-Note that events are always scoped per canvas instance, so they don't conflict with those of others. Clicking on canvas fires "mouse:down" and "mouse:up" on that exact canvas instance; clicking on another canvas fires events on that canvas instance.
+## Events handled by canvas
+
+Note that events are always scoped per canvas instance, so they don't conflict with those of others. Clicking on canvas triggers "mouse:down" and "mouse:up" on that exact canvas instance; clicking on another canvas fires events on that canvas instance. Take a look at the [examples below](#demos-and-examples) to see how you register to canvas related events.
 
 The list of currently-existing events is as follows:
 
@@ -41,17 +43,47 @@ The list of currently-existing events is as follows:
 - selection:created — fired after selection is created (after active group is created)
 
 
-**Example**
+## Demos and Examples
+
+- [DEMO: Event inspector](http://fabricjs.com/events)
+- [DEMO: Object hovering](http://fabricjs.com/hovering)
 
 ```javascript
-// Outputting object's coordinates (in console's log) every time object is moved
+//EXAMPLE: How to register to canvas related events
 
-var canvas = new fabric.Element('my-canvas');
-...
-canvas.on('object:moving', function(e) {
-  var activeObject = e.target;
-  console.log(activeObject.get('left'), activeObject.get('top'));
+//instance of fabric.Canvas
+var canvas = new fabric.Canvas('my-canvas');
+
+//handler for moving objects on canvas
+var moveHandler = function (evt) {
+    var movingObject = e.target;
+    console.log(movingObject.get('left'), movingObject.get('top'));
+};
+
+//handler for done modifying objects on canvas
+var modifiedHandler = function (evt) {
+    var modifiedObject = e.target;
+    console.log(modifiedObject.get('left'), modifiedObject.get('top'));
+};
+
+var customEvtHandler = function (evt) {
+    console.log("I was triggered by a custom event.");
+};
+
+//either you register "event by event"
+canvas.on('object:moving', moveHandler);
+canvas.on('object:modified', modifiedHandler);
+canvas.on('custom:event', customEvtHandler);
+
+//or you register with key/value pairs
+canvas.on({
+    'object:moving' : moveHandler,
+    'object:modified' : modifiedHandler,
+    'custom:event' : customEvtHandler
 });
+
+//trigger our custom event handler
+canvas.trigger("custom:event", {...});
 ```
 
 ```javascript
