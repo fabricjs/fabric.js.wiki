@@ -7,7 +7,7 @@
 - [ ] Support for re-rendering only changed part of a screen (for performance)
 - [ ] Curved text
 - [ ] Text word-spacing
-- [ ] Letter-spacing
+- [x] Letter-spacing
 - [ ] Stamp tool [like here](https://sketch.io/sketchpad/)
 - [ ] WebGL renderer
 - [x] Color animation
