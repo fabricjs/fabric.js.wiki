@@ -42,6 +42,32 @@ The list of currently-existing events is as follows:
 - selection:cleared — fired after selection is cleared (after active group is destroyed)
 - selection:created — fired after selection is created (after active group is created)
 
+## Events handled by objects
+
+**General**
+
+- added
+- removed
+
+**Mouse related**
+
+- mousedown
+- mouseup
+- mouseover
+- mouseout
+
+**Modification related**
+
+- modified
+- rotating
+- scaling
+- moving
+- skewing
+
+**Selection related**
+
+- deselected
+- selected
 
 ## Demos and Examples
 
@@ -56,13 +82,13 @@ var canvas = new fabric.Canvas('my-canvas');
 
 //handler for moving objects on canvas
 var moveHandler = function (evt) {
-    var movingObject = e.target;
+    var movingObject = evt.target;
     console.log(movingObject.get('left'), movingObject.get('top'));
 };
 
 //handler for done modifying objects on canvas
 var modifiedHandler = function (evt) {
-    var modifiedObject = e.target;
+    var modifiedObject = evt.target;
     console.log(modifiedObject.get('left'), modifiedObject.get('top'));
 };
 
