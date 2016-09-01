@@ -44,6 +44,13 @@ The list of currently-existing events is as follows:
 - selection:cleared — fired after selection is cleared (after active group is destroyed)
 - selection:created — fired after selection is created (after active group is created)
 
+**Text related**
+
+- text:editing:entered
+- text:editing:exited
+- text:selection:changed
+- text:changed
+
 ## Events handled by objects
 
 **General**
@@ -73,7 +80,12 @@ The list of currently-existing events is as follows:
 
 **Text related**
 
+- editing:entered
+- editing:exited
 - selection:changed — cursor selection in iText has changed
+- changed
+- dblclick
+- tripleclick
 
 ## Demos and Examples
 
