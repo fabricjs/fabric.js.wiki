@@ -71,6 +71,10 @@ The list of currently-existing events is as follows:
 - deselected
 - selected
 
+**Text related**
+
+- selection:changed — cursor selection in iText has changed
+
 ## Demos and Examples
 
 - [DEMO: Event inspector](http://fabricjs.com/events)
