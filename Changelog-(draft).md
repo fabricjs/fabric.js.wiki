@@ -1,3 +1,7 @@
+### 1.6.5
+
+- Fix: charspacing, do not get subzero with charwidth.
+
 ### 1.6.4
 
 - Improvement: Ignore svg: namespace during svg import. [#3081](https://github.com/kangax/fabric.js/pull/3081)
