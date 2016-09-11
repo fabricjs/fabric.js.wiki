@@ -1,0 +1,10 @@
+BackIncompat:
+- rename backgroundColor to backgroundFill, added support for pattern, gradients, colors.
+- rename overlayColor to overlayFill, added support for pattern, gradients, colors.
+- rename backgroundImage to backgroundObject, added support for any kind of fabricObject.
+- rename opacityImage to opacityObject, added support for any kind of fabricObject.
+- loading backgroundImage by url no more possible (create image from Url and then set as background)
+- renamed _getNonTransformedDimensions and _getTransformedDimensions to getNonTransformedDimensions and getTransformedDimensions.
+- deleted getWidth and getHeight: the name was confusional with a normal getter, they were returning the transformed width and height. Please use getTransformedDimension().x and getTransformedDimension().y
+- removed loadFromDatalessJSON, use normal loadFromJSON
+- removed alias class fabricElement
