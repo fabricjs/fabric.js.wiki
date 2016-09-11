@@ -8,3 +8,4 @@ BackIncompat:
 - deleted getWidth and getHeight: the name was confusional with a normal getter, they were returning the transformed width and height. Please use getTransformedDimension().x and getTransformedDimension().y
 - removed loadFromDatalessJSON, use normal loadFromJSON
 - removed alias class fabricElement
+- renamed renderOnAddRemove in automaticRender and expande its usage to moveTo, moveBackward, moveForward, setActiveObject, and other function that where automatically rendering. Mouse action render automatically.
