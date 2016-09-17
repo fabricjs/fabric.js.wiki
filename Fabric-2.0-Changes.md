@@ -1,3 +1,7 @@
+#2.0.0
+
+Improvement: Added fill for images. support gradients, patterns, colors. [3269]()
+
 BackIncompat:
 - rename backgroundColor to backgroundFill, added support for pattern, gradients, colors.
 - rename overlayColor to overlayFill, added support for pattern, gradients, colors.
