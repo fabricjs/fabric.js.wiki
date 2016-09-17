@@ -13,3 +13,4 @@ BackIncompat:
 - removed loadFromDatalessJSON, use normal loadFromJSON
 - removed alias class fabricElement
 - renamed renderOnAddRemove in automaticRender and expande its usage to moveTo, moveBackward, moveForward, setActiveObject, and other function that where automatically rendering. Mouse action render automatically.
+- JSON saved states: the fill property of the images will get rendered.
