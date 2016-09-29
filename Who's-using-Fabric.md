@@ -3,7 +3,7 @@ This is a list of sites/apps/games using Fabric.js as well as user-submitted exa
 Feel free to add your own!
 
 ### Sites/Apps
-* **BrainFans** — [Create your own brain teasers, use logic & creativity, earn points (see creator in the menu)](http://www.brainfans.com/)
+* **BrainFans.com** — [Create your own brain teasers, use logic & creativity, earn points (see creator in the menu)](http://www.brainfans.com/)
 * **DesignSoftware.Ninja** — [Responsive web to print and custom t shirt and product design software that works as module with Prestashop and Magento](http://www.designsoftware.ninja/)
 * **MockOla** — [free tool for designing, mocking, and wireframing user interfaces & concepts](https://mockola.com/)
 * **Picturer.me** — [free online vector editor](https://picturer.me/)
