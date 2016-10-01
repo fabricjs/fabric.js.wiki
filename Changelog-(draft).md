@@ -13,6 +13,7 @@
 - Fix: clear method clear all properties of canvas [#3305](https://github.com/kangax/fabric.js/pull/3305)
 - Fix: text area position method takes in account canvas offset [#3306](https://github.com/kangax/fabric.js/pull/3306)
 - Improvement: Added event on right click and possibility to hide the context menu with a flag [3308](https://github.com/kangax/fabric.js/pull/3308)
+- Fix: remove canvas reference from object when object gets removed from canvas [#3307](https://github.com/kangax/fabric.js/pull/3307)
 
 ### 1.6.4
 
