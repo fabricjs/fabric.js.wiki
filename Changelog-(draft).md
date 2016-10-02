@@ -16,6 +16,7 @@
 - Fix: remove canvas reference from object when object gets removed from canvas [#3307](https://github.com/kangax/fabric.js/pull/3307)
 - Improvement: use native stroke dash if available [#3309](https://github.com/kangax/fabric.js/pull/3309)
 - Fix: Export correct src when exporting to svg [#3310](https://github.com/kangax/fabric.js/pull/3310)
+- Fix: Stop text to go on zero dimensions [#3312](https://github.com/kangax/fabric.js/pull/3312)
 
 ### 1.6.4
 
