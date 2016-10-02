@@ -17,6 +17,9 @@
 - Improvement: use native stroke dash if available [#3309](https://github.com/kangax/fabric.js/pull/3309)
 - Fix: Export correct src when exporting to svg [#3310](https://github.com/kangax/fabric.js/pull/3310)
 - Fix: Stop text to go on zero dimensions [#3312](https://github.com/kangax/fabric.js/pull/3312)
+- Fix: Error in dataURL with multiplier was outputting very big canvas with retina [#3314](https://github.com/kangax/fabric.js/pull/3314)
+- Fix: Error in style map was not respecting style if textbox started with space [#3315](https://github.com/kangax/fabric.js/pull/3315)
+
 
 ### 1.6.4
 
