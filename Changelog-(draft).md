@@ -1,3 +1,8 @@
+### 1.6.6
+
+- Add: Contrast and Saturate filters [#3341](https://github.com/kangax/fabric.js/pull/3341)
+
+
 ### 1.6.5
 
 - Fix: charspacing, do not get subzero with charwidth.
