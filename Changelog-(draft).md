@@ -1,3 +1,6 @@
+### 1.6.7
+- Add: Snap rotation added to objects. two parameter introduced, snapAngle and snapTreshold. [#3383](https://github.com/kangax/fabric.js/pull/3383)
+
 ### 1.6.6
 
 - Add: Contrast and Saturate filters [#3341](https://github.com/kangax/fabric.js/pull/3341)
