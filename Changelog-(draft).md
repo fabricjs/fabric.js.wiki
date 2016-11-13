@@ -1,3 +1,6 @@
+### 1.7.0
+- Add: Object Caching [#3417](https://github.com/kangax/fabric.js/pull/3417)
+
 ### 1.6.7
 - Add: Snap rotation added to objects. two parameter introduced, snapAngle and snapTreshold. [#3383](https://github.com/kangax/fabric.js/pull/3383)
 - Fix: Pass target to right click event. [#3381](https://github.com/kangax/fabric.js/pull/3381)
