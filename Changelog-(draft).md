@@ -1,7 +1,10 @@
 ### 1.7.0
+
 - Add: Object Caching [#3417](https://github.com/kangax/fabric.js/pull/3417)
+- Improvement: group internal objects have coords not affected by canvas zoom [#3420](https://github.com/kangax/fabric.js/pull/3420)
 
 ### 1.6.7
+
 - Add: Snap rotation added to objects. two parameter introduced, snapAngle and snapTreshold. [#3383](https://github.com/kangax/fabric.js/pull/3383)
 - Fix: Pass target to right click event. [#3381](https://github.com/kangax/fabric.js/pull/3381)
 - Fix: Correct rendering of bg color for styled text and correct clearing of itext area. [#3388](https://github.com/kangax/fabric.js/pull/3388)
