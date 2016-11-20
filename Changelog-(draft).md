@@ -2,6 +2,9 @@
 
 - Add: Object Caching [#3417](https://github.com/kangax/fabric.js/pull/3417)
 - Improvement: group internal objects have coords not affected by canvas zoom [#3420](https://github.com/kangax/fabric.js/pull/3420)
+- Fix: itext cursor trails on initDimension [#3436](https://github.com/kangax/fabric.js/pull/3436)
+- Fix: null check on .setActive [#3435](https://github.com/kangax/fabric.js/pull/3435)
+- Fix: function error in clone deep. [#3434](https://github.com/kangax/fabric.js/pull/3434)
 
 ### 1.6.7
 
