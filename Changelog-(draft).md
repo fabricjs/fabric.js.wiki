@@ -1,6 +1,8 @@
 ### 1.8.0
 
+### 1.7.1
 
+ - Fix: hotfix for textbox [#3440](https://github.com/kangax/fabric.js/pull/3440)
 
 ### 1.7.0
 
