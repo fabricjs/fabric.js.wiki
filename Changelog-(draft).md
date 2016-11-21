@@ -1,3 +1,7 @@
+### 1.8.0
+
+
+
 ### 1.7.0
 
 - Add: Object Caching [#3417](https://github.com/kangax/fabric.js/pull/3417)
