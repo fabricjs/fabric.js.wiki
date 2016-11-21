@@ -16,3 +16,5 @@ BackIncompat:
 - JSON saved states: the fill property of the images will get rendered.
 - Upgraded to jsdom latest. Node 4 onward required.
 - Removed support of ie < 9.
+- Removed setAngle, left rotate alias
+- Removed canvas._resetObjectTransform. Unused lesser duplicate of fabric.util.resetObjectTransform
