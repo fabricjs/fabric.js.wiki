@@ -2,7 +2,11 @@
 
 ### 1.7.1
 
- - Fix: hotfix for textbox [#3440](https://github.com/kangax/fabric.js/pull/3440)
+ - Add: Gradients/Patterns support customAttributes in toObject method [#3477](https://github.com/kangax/fabric.js/pull/3477)
+ - Fix: IText/Textbox not blurring keyboard on ios 10 [#3476](https://github.com/kangax/fabric.js/pull/3476)
+ - Fix: Shadow on freedrawing and zoomed canvas [#3475](https://github.com/kangax/fabric.js/pull/3475)
+ - Fix: Fix for group returning negative scales [#3474](https://github.com/kangax/fabric.js/pull/3474)
+ - Fix: hotfix for textbox [#3441](https://github.com/kangax/fabric.js/pull/3441)[#3473](https://github.com/kangax/fabric.js/pull/3473)
 
 ### 1.7.0
 
