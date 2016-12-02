@@ -18,3 +18,5 @@ BackIncompat:
 - Removed support of ie < 9.
 - Removed setAngle, left rotate alias
 - Removed canvas._resetObjectTransform. Unused lesser duplicate of fabric.util.resetObjectTransform
+- getBoundingRect now returns canvas relative coordinates, ignoring zoom and ignoring padding.
+- setCoords has been splitted in 2 parts. When working with geometry you can call `calcCoords` to get only the four main points of the object and do your calculation.
