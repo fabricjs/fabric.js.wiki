@@ -52,6 +52,7 @@ Feel free to add your own!
 * **Equinox - Who are you?** [https://whoareyou.equinox.com/] (https://whoareyou.equinox.com/)
 * **Geckos** - A card editor [http://www.github.com/gulix/geckos](http://www.github.com/gulix/geckos)
 * **IXXI** - Wall decoration platform [http://create.ixxidesign.com](http://create.ixxidesign.com)
+* **DrawerJs** - A HTML Canvas Editor to build a drawing tool on your own website [https://www.drawerjs.com](https://www.drawerjs.com)
 
 ### Games
 
