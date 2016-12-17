@@ -1,7 +1,7 @@
 ### 1.8.0
 
 ### 1.7.2
-
+ - Fix: Textbox do not use stylemap for line wrapping [#3541](https://github.com/kangax/fabric.js/pull/3541)
  - Fix: Fix for firing object:modfied in macOS sierra [#3539](https://github.com/kangax/fabric.js/pull/3539)
  - Fix: Itext with object caching was not refreshing selection correctly. [#3538](https://github.com/kangax/fabric.js/pull/3538)
  - Fix: stateful now works again with activeGroup and dinamyc swap between stateful false/true. [#3537](https://github.com/kangax/fabric.js/pull/3537)
