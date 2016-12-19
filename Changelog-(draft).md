@@ -1,4 +1,7 @@
 ### 1.8.0
+### 1.7.3
+
+- Improvement: do not reload backgroundImage as an image if is different type [#3550](https://github.com/kangax/fabric.js/pull/3550)
 
 ### 1.7.2
  - Fix: Textbox do not use stylemap for line wrapping [#3546](https://github.com/kangax/fabric.js/pull/3546)
