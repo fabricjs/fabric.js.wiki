@@ -64,6 +64,7 @@ The list of currently-existing events is as follows:
 - mouseup
 - mouseover
 - mouseout
+- wheel
 
 **Modification related**
 
