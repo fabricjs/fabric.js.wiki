@@ -1,6 +1,7 @@
 ### 1.8.0
 ### 1.7.3
 
+- Fix: Wait for pattern loading before calling callback [#3598]
 - Fix: add 2 extra pixels to cache canvases to avoid aliasing cut [#3596](https://github.com/kangax/fabric.js/pull/3596)
 - Fix: Rerender when deselect an itext editing object [#3594](https://github.com/kangax/fabric.js/pull/3594)
 - Fix: save new state of dimensionProperties at every cache clear [#3595](https://github.com/kangax/fabric.js/pull/3595)
