@@ -1,4 +1,7 @@
 ### 1.8.0
+
+- Add: fabric.Color support toHexa() method now [#3615](https://github.com/kangax/fabric.js/pull/3615)
+
 ### 1.7.3
 
 - Improvement: Mousewheel event is handled with target and fired also from objects. [#3612](https://github.com/kangax/fabric.js/pull/3612)
