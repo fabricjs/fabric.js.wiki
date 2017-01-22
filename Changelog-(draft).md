@@ -1,5 +1,10 @@
 ### 1.8.0
 
+### 1.7.4
+
+- Removed hover cursor for non selectable ojects [#3643](https://github.com/kangax/fabric.js/pull/3643)
+- Switch to passive event for touch move [#3643](https://github.com/kangax/fabric.js/pull/3643)
+- Restart rendering of cursor after entering some text [#3643](https://github.com/kangax/fabric.js/pull/3643)
 - Add: fabric.Color support toHexa() method now [#3615](https://github.com/kangax/fabric.js/pull/3615)
 
 ### 1.7.3
