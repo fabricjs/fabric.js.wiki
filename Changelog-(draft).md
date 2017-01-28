@@ -2,6 +2,7 @@
 
 ### 1.7.4
 
+- Removed reference to hovered target when target gets removed [#3657](https://github.com/kangax/fabric.js/pull/3657)
 - Removed hover cursor for non selectable ojects [#3643](https://github.com/kangax/fabric.js/pull/3643)
 - Switch to passive event for touch move [#3643](https://github.com/kangax/fabric.js/pull/3643)
 - Restart rendering of cursor after entering some text [#3643](https://github.com/kangax/fabric.js/pull/3643)
