@@ -2,6 +2,10 @@
 
 ### 1.7.4
 
+- Made getBoundingRect available to return both absolute or standard bounding rect [#3614](https://github.com/kangax/fabric.js/pull/3614)
+- Introduced calcViewportBoundaries() function for fabric.StaticCanvas [#3614](https://github.com/kangax/fabric.js/pull/3614)
+- Introduced isOnScreen() function for fabric.Object [#3614](https://github.com/kangax/fabric.js/pull/3614)
+- Subclassed Polygon from polyline [#3614](https://github.com/kangax/fabric.js/pull/3614)
 - Removed reference to hovered target when target gets removed [#3657](https://github.com/kangax/fabric.js/pull/3657)
 - Removed hover cursor for non selectable ojects [#3643](https://github.com/kangax/fabric.js/pull/3643)
 - Switch to passive event for touch move [#3643](https://github.com/kangax/fabric.js/pull/3643)
