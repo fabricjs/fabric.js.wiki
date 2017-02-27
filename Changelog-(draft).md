@@ -5,7 +5,8 @@
 - incompat: removed the es5 / JSON shim support [#3722](https://github.com/kangax/fabric.js/pull/3722)
 
 ### 1.7.7
-- Fix text initialization [#3745] (https://github.com/kangax/fabric.js/pull/3745)
+- Fix for opacity parsing in svg with nested opacities [#3747] (https://github.com/kangax/fabric.js/pull/3747)
+- Fix text initialization and boundingrect [#3745] (https://github.com/kangax/fabric.js/pull/3745)
 - Fix line bounding box [#3742] (https://github.com/kangax/fabric.js/pull/3742)
 - Improvement: do not pollute style object while typing if not necessary [#3743](https://github.com/kangax/fabric.js/pull/3743)
 - fix for broken prototype chain when restoring a dataless object on fill an stroke [#3735](https://github.com/kangax/fabric.js/pull/3735)
