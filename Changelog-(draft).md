@@ -3,6 +3,10 @@
 - incompat: Paths cannot be restored anymore from strings [#3713](https://github.com/kangax/fabric.js/pull/3713)
 - incompat: bumped node version to 4+ and jsdom to 9. [#3717](https://github.com/kangax/fabric.js/pull/3717)
 - incompat: removed the es5 / JSON shim support [#3722](https://github.com/kangax/fabric.js/pull/3722)
+- fix/incopat: IText setSelectionStyles does not change anymore style if no selection is present [#3765] (https://github.com/kangax/fabric.js/pull/3765)
+
+### 1.7.8
+
 
 ### 1.7.7
 - Fix for opacity parsing in svg with nested opacities [#3747] (https://github.com/kangax/fabric.js/pull/3747)
