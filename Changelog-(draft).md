@@ -1,12 +1,12 @@
 ### 2.0.0
 
-- incompat: Paths cannot be restored anymore from strings [#3713] (https://github.com/kangax/fabric.js/pull/3713)
-- incompat: bumped node version to 4+ and jsdom to 9. [#3717] (https://github.com/kangax/fabric.js/pull/3717)
-- incompat: removed the es5 / JSON shim support [#3722] (https://github.com/kangax/fabric.js/pull/3722)
-- fix/incompat: IText setSelectionStyles does not change anymore style if no selection is present [#3765] (https://github.com/kangax/fabric.js/pull/3765)
+- incompat: Paths cannot be restored anymore from strings [#3713](https://github.com/kangax/fabric.js/pull/3713)
+- incompat: bumped node version to 4+ and jsdom to 9. [#3717](https://github.com/kangax/fabric.js/pull/3717)
+- incompat: removed the es5 / JSON shim support [#3722](https://github.com/kangax/fabric.js/pull/3722)
+- fix/incompat: IText setSelectionStyles does not change anymore style if no selection is present [#3765](https://github.com/kangax/fabric.js/pull/3765)
 - skipOffscreen default to true
-- Text.setSelectionStyle does not change anything if there is no selection [#3765] (https://github.com/kangax/fabric.js/pull/3765)
-- Switch to canvas-prebuilt as dependency. Added parameter to choose the canvas package [#3757] (https://github.com/kangax/fabric.js/pull/3757)
+- Text.setSelectionStyle does not change anything if there is no selection [#3765](https://github.com/kangax/fabric.js/pull/3765)
+- Switch to canvas-prebuilt as dependency. Added parameter to choose the canvas package [#3757](https://github.com/kangax/fabric.js/pull/3757)
 
 ### 1.7.8
 - Fix: Path parsing error in bounding boxes of curves [#3774](https://github.com/kangax/fabric.js/pull/3774)
