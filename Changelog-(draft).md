@@ -4,9 +4,15 @@
 - incompat: bumped node version to 4+ and jsdom to 9. [#3717](https://github.com/kangax/fabric.js/pull/3717)
 - incompat: removed the es5 / JSON shim support [#3722](https://github.com/kangax/fabric.js/pull/3722)
 - fix/incompat: IText setSelectionStyles does not change anymore style if no selection is present [#3765] (https://github.com/kangax/fabric.js/pull/3765)
+- skipOffscreen default to true
+- Text.setSelectionStyle does not change anything if there is no selection [#3765] (https://github.com/kangax/fabric.js/pull/3765)
+- Switch to canvas-prebuilt as dependency. Added parameter to choose the canvas package [#3757] (https://github.com/kangax/fabric.js/pull/3757)
 
 ### 1.7.8
-
+- Fix: Path parsing error in bounding boxes of curves [#3774] (https://github.com/kangax/fabric.js/pull/3774)
+- Add: Middle click mouse management on canvas [#3764] (https://github.com/kangax/fabric.js/pull/3764)
+- Add: Add parameter to detect and skip offscreen drawing [#3758] (https://github.com/kangax/fabric.js/pull/3758)
+- Fix: textarea loosing focus after a drag and exit from canvas [#3759] (https://github.com/kangax/fabric.js/pull/3759)
 
 ### 1.7.7
 - Fix for opacity parsing in svg with nested opacities [#3747] (https://github.com/kangax/fabric.js/pull/3747)
