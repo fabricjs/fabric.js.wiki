@@ -1,23 +1,23 @@
 ### 2.0.0
 
-- incompat: Paths cannot be restored anymore from strings [#3713](https://github.com/kangax/fabric.js/pull/3713)
-- incompat: bumped node version to 4+ and jsdom to 9. [#3717](https://github.com/kangax/fabric.js/pull/3717)
-- incompat: removed the es5 / JSON shim support [#3722](https://github.com/kangax/fabric.js/pull/3722)
+- incompat: Paths cannot be restored anymore from strings [#3713] (https://github.com/kangax/fabric.js/pull/3713)
+- incompat: bumped node version to 4+ and jsdom to 9. [#3717] (https://github.com/kangax/fabric.js/pull/3717)
+- incompat: removed the es5 / JSON shim support [#3722] (https://github.com/kangax/fabric.js/pull/3722)
 - fix/incompat: IText setSelectionStyles does not change anymore style if no selection is present [#3765] (https://github.com/kangax/fabric.js/pull/3765)
 - skipOffscreen default to true
 - Text.setSelectionStyle does not change anything if there is no selection [#3765] (https://github.com/kangax/fabric.js/pull/3765)
 - Switch to canvas-prebuilt as dependency. Added parameter to choose the canvas package [#3757] (https://github.com/kangax/fabric.js/pull/3757)
 
 ### 1.7.8
-- Fix: Path parsing error in bounding boxes of curves [#3774] (https://github.com/kangax/fabric.js/pull/3774)
-- Add: Middle click mouse management on canvas [#3764] (https://github.com/kangax/fabric.js/pull/3764)
-- Add: Add parameter to detect and skip offscreen drawing [#3758] (https://github.com/kangax/fabric.js/pull/3758)
-- Fix: textarea loosing focus after a drag and exit from canvas [#3759] (https://github.com/kangax/fabric.js/pull/3759)
+- Fix: Path parsing error in bounding boxes of curves [#3774](https://github.com/kangax/fabric.js/pull/3774)
+- Add: Middle click mouse management on canvas [#3764](https://github.com/kangax/fabric.js/pull/3764)
+- Add: Add parameter to detect and skip offscreen drawing [#3758](https://github.com/kangax/fabric.js/pull/3758)
+- Fix: textarea loosing focus after a drag and exit from canvas [#3759](https://github.com/kangax/fabric.js/pull/3759)
 
 ### 1.7.7
-- Fix for opacity parsing in svg with nested opacities [#3747] (https://github.com/kangax/fabric.js/pull/3747)
-- Fix text initialization and boundingrect [#3745] (https://github.com/kangax/fabric.js/pull/3745)
-- Fix line bounding box [#3742] (https://github.com/kangax/fabric.js/pull/3742)
+- Fix for opacity parsing in svg with nested opacities [#3747](https://github.com/kangax/fabric.js/pull/3747)
+- Fix text initialization and boundingrect [#3745](https://github.com/kangax/fabric.js/pull/3745)
+- Fix line bounding box [#3742](https://github.com/kangax/fabric.js/pull/3742)
 - Improvement: do not pollute style object while typing if not necessary [#3743](https://github.com/kangax/fabric.js/pull/3743)
 - fix for broken prototype chain when restoring a dataless object on fill an stroke [#3735](https://github.com/kangax/fabric.js/pull/3735)
 - fix for deselected event not fired on mouse actions [#3716](https://github.com/kangax/fabric.js/pull/3716)
@@ -27,15 +27,15 @@
 - Fix: make the cacheCanvas created on the fly if not available [#3705](https://github.com/kangax/fabric.js/pull/3705)
 
 ### 1.7.5
-- Improvement: draw textbackgroundColor in one single pass when possible @stefanhayden [#3698] (https://github.com/kangax/fabric.js/pull/3698)
-- Improvement: fire selection changed event just if text is editing [#3702] (https://github.com/kangax/fabric.js/pull/3702)
-- Improvement: Add object property 'needsItsOwnCache' [#3703] (https://github.com/kangax/fabric.js/pull/3703)
-- Improvement: Skip unnecessary transform if they can be detected with a single if [#3704] (https://github.com/kangax/fabric.js/pull/3704)
+- Improvement: draw textbackgroundColor in one single pass when possible @stefanhayden [#3698](https://github.com/kangax/fabric.js/pull/3698)
+- Improvement: fire selection changed event just if text is editing [#3702](https://github.com/kangax/fabric.js/pull/3702)
+- Improvement: Add object property 'needsItsOwnCache' [#3703](https://github.com/kangax/fabric.js/pull/3703)
+- Improvement: Skip unnecessary transform if they can be detected with a single if [#3704](https://github.com/kangax/fabric.js/pull/3704)
 
 ### 1.7.4
-- Fix: Moved all the touch event to passive false so that they behave as before chrome changes [#3690] (https://github.com/kangax/fabric.js/pull/3690)
-- Fix: force top and left in the object representation of a path to avoid reparsing on restore [#3691] (https://github.com/kangax/fabric.js/pull/3691)
-- Add: Enable `deselected` event for activeObject switch. Ensure deactivateAll call exitEditing [#3689] (https://github.com/kangax/fabric.js/pull/3689)
+- Fix: Moved all the touch event to passive false so that they behave as before chrome changes [#3690](https://github.com/kangax/fabric.js/pull/3690)
+- Fix: force top and left in the object representation of a path to avoid reparsing on restore [#3691](https://github.com/kangax/fabric.js/pull/3691)
+- Add: Enable `deselected` event for activeObject switch. Ensure deactivateAll call exitEditing [#3689](https://github.com/kangax/fabric.js/pull/3689)
 - Fix: Perform subtargetCheck also if the group is an active object and on activeGroup [#3688](https://github.com/kangax/fabric.js/pull/3688)
 - Fix: Made cursor operation more precise at high canvas zoom level [#3671](https://github.com/kangax/fabric.js/pull/3671)
 - Add: Made getBoundingRect available to return both absolute or standard bounding rect [#3614](https://github.com/kangax/fabric.js/pull/3614)
