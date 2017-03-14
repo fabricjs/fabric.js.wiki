@@ -9,6 +9,7 @@
 - Switch to canvas-prebuilt as dependency. Added parameter to choose the canvas package [#3757](https://github.com/kangax/fabric.js/pull/3757)
 
 ### 1.7.8
+- Fix: Fix dirty flag propagation [#3782](https://github.com/kangax/fabric.js/pull/3782)
 - Fix: Path parsing error in bounding boxes of curves [#3774](https://github.com/kangax/fabric.js/pull/3774)
 - Add: Middle click mouse management on canvas [#3764](https://github.com/kangax/fabric.js/pull/3764)
 - Add: Add parameter to detect and skip offscreen drawing [#3758](https://github.com/kangax/fabric.js/pull/3758)
