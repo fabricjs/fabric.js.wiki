@@ -60,6 +60,7 @@ Feel free to add your own!
 * **Roll20** - [HTML5 virtual tabletop for playing pen and paper games/RPGs online](http://roll20.net)
 * **Arcade Volleyball** — [Classic arcade game](http://www.arcade-volleyball.com/)
 * **ChromaPop** — [ChromaPop game made with Fabric](http://jonathanzong.com/chromapop/)
+* **Krugougo** — [Arcade / geometry game built with Fabric.js](http://krugougo.cincplug.com/)
 
 ### Demo
 * **Image Segmentation / Background Removal** [Image Eraser](http://www.eraseimage.com/) - An open source angular app that allows use to remove backgrounds from images and perform segmentation inside browser using FabricJS and Superpixel algorithms.
