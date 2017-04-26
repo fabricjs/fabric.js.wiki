@@ -8,6 +8,10 @@
 - Text.setSelectionStyle does not change anything if there is no selection [#3765](https://github.com/kangax/fabric.js/pull/3765)
 - Switch to canvas-prebuilt as dependency. Added parameter to choose the canvas package [#3757](https://github.com/kangax/fabric.js/pull/3757)
 
+### 1.7.12
+
+- Improvement: better management of right/middle click [#3888](https://github.com/kangax/fabric.js/pull/3888)
+
 ### 1.7.11
 
 - Hotfix: restored path-groups abitlity to render [#3877](https://github.com/kangax/fabric.js/pull/3877)
