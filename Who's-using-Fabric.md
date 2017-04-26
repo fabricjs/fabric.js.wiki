@@ -66,4 +66,4 @@ Feel free to add your own!
 * **Image Segmentation / Background Removal** [Image Eraser](http://www.eraseimage.com/) - An open source angular app that allows use to remove backgrounds from images and perform segmentation inside browser using FabricJS and Superpixel algorithms.
 * **Vector Image Editor** [Fabric.js Editor](https://github.com/danielktaylor/fabric-js-editor) - open source demo project using Fabric.js to build an image editor
 * **Image Editor** [Tui Component Image Editor](https://github.com/nhnent/tui.component.image-editor) - An open source, provides apis to edit image - Crop, Flip, Rotation, ... [demo](http://nhnent.github.io/tui.component.image-editor/1.3.0/tutorial-basic.html)
-* **Online Product Designer Tools** * - [Website](https://productsdesignerpro.com/)
+* **Online Product Designer Tools** * - [PDP](https://productsdesignerpro.com/)
