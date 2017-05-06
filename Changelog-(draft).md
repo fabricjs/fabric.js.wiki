@@ -16,6 +16,7 @@
 - Fix: can start selection on top of non selectable object [#3892](https://github.com/kangax/fabric.js/pull/3892)
 - Improvement: better management of right/middle click [#3888](https://github.com/kangax/fabric.js/pull/3888)
 - Fix: subTargetCheck on activeObject/activeGroup was firing too many events [#3909](https://github.com/kangax/fabric.js/pull/3909)
+- Fix: After addWithUpdate or removeWithUpdate object coords must be updated. [#3911](https://github.com/kangax/fabric.js/pull/3911)
 
 ### 1.7.11
 
