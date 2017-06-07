@@ -12,6 +12,7 @@
 
 ### 1.7.12
 
+- Cache fixes: fix uncached pathGroup, removed cache creation at initialize time [#3982](https://github.com/kangax/fabric.js/pull/3982)
 - Improvement: nextTarget to mouseOut and prevTarget to mouseOver [#3900](https://github.com/kangax/fabric.js/pull/3900)
 - Improvement: add isClick boolean to left mouse up [#3898](https://github.com/kangax/fabric.js/pull/3898)
 - Fix: can start selection on top of non selectable object [#3892](https://github.com/kangax/fabric.js/pull/3892)
