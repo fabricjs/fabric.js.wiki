@@ -13,6 +13,9 @@
 - improvement: added support for request animation frame in mouse events [#3997](https://github.com/kangax/fabric.js/pull/3997)
 - added dblclick support for all objects [#3998](https://github.com/kangax/fabric.js/pull/3997)
 
+### 1.7.14
+- Add: Marked the hiddentextarea from itext so that custom projects can recognize it. [#4022](https://github.com/kangax/fabric.js/pull/4022)
+
 ### 1.7.13
 
 - Fix: Try to minimize delay in loadFroJson [#4007](https://github.com/kangax/fabric.js/pull/4007)
