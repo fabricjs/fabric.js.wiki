@@ -14,6 +14,7 @@
 - added dblclick support for all objects [#3998](https://github.com/kangax/fabric.js/pull/3997)
 
 ### 1.7.14
+- Fix: Make groups and statefull cache work. [#4032](https://github.com/kangax/fabric.js/pull/4032)
 - Add: Marked the hiddentextarea from itext so that custom projects can recognize it. [#4022](https://github.com/kangax/fabric.js/pull/4022)
 
 ### 1.7.13
