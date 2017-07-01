@@ -15,6 +15,7 @@
 - textbox scale as a normal object [#4052](https://github.com/kangax/fabric.js/pull/4052)
 
 ### 1.7.15
+- Improvement: Made iText keymap public. [#4053]
 - Improvement: Fix a bug in updateCacheCanvas that was returning always true [#4051]
 
 ### 1.7.14
