@@ -12,6 +12,7 @@
 - forced all fromObject and fromElement to be async, normalized api. [#3996](https://github.com/kangax/fabric.js/pull/3996)
 - improvement: added support for request animation frame in mouse events [#3997](https://github.com/kangax/fabric.js/pull/3997)
 - added dblclick support for all objects [#3998](https://github.com/kangax/fabric.js/pull/3997)
+- textbox scale as a normal object [#4052](https://github.com/kangax/fabric.js/pull/4052)
 
 ### 1.7.15
 - Improvement: Fix a bug in updateCacheCanvas that was returning always true [#4051]
