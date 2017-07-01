@@ -13,6 +13,9 @@
 - improvement: added support for request animation frame in mouse events [#3997](https://github.com/kangax/fabric.js/pull/3997)
 - added dblclick support for all objects [#3998](https://github.com/kangax/fabric.js/pull/3997)
 
+### 1.7.15
+- Improvement: Fix a bug in updateCacheCanvas that was returning always true [#4051]
+
 ### 1.7.14
 - Improvement: Avoid cache canvas to resize each mouse move step. [#4037](https://github.com/kangax/fabric.js/pull/4037)
 - Improvement: Make cache canvas limited in size. [#4035](https://github.com/kangax/fabric.js/pull/4035)
