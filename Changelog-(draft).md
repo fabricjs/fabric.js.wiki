@@ -14,6 +14,9 @@
 - added dblclick support for all objects [#3998](https://github.com/kangax/fabric.js/pull/3997)
 - textbox scale as a normal object [#4052](https://github.com/kangax/fabric.js/pull/4052)
 
+### 1.7.16
+- Improvement: Pass the event to object:modified when available. [#4061](https://github.com/kangax/fabric.js/pull/4061)
+
 ### 1.7.15
 - Improvement: Made iText keymap public. [#4053](https://github.com/kangax/fabric.js/pull/4053)
 - Improvement: Fix a bug in updateCacheCanvas that was returning always true [#4051](https://github.com/kangax/fabric.js/pull/4051)
