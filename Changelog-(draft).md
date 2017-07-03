@@ -13,6 +13,8 @@
 - improvement: added support for request animation frame in mouse events [#3997](https://github.com/kangax/fabric.js/pull/3997)
 - added dblclick support for all objects [#3998](https://github.com/kangax/fabric.js/pull/3997)
 - textbox scale as a normal object [#4052](https://github.com/kangax/fabric.js/pull/4052)
+- Removed image meetOrSlice, alignX, alignY, introduced cropX, cropY [#4055](https://github.com/kangax/fabric.js/pull/4055)
+- Added Text.cleanStyle, Text.removeStyle [#4060](https://github.com/kangax/fabric.js/pull/4060)
 
 ### 1.7.16
 - Improvement: Pass the event to object:modified when available. [#4061](https://github.com/kangax/fabric.js/pull/4061)
