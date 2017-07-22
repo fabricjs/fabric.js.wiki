@@ -24,6 +24,11 @@
 - change: pathOffset does not get exported anymore in path.toObject, toDatalessObject export sourcePath instead of modifying path. [#4108](https://github.com/kangax/fabric.js/pull/4108)
 
 ### 1.7.17
+Fix: avoid bringFroward, sendBackwards to swap objects in active selections [#4119](https://github.com/kangax/fabric.js/pull/4119)
+Fix: avoid disposing canvas on mouse event to throw error [#4119](https://github.com/kangax/fabric.js/pull/4119)
+Fix: make svg respect white spaces [#4119](https://github.com/kangax/fabric.js/pull/4119)
+Fix: avoid exporting bgImage and overlayImage if excludeFromExport = true [#4119](https://github.com/kangax/fabric.js/pull/4119)
+Fix: avoid safari adding nonBreakableSpaces in textarea [#4119](https://github.com/kangax/fabric.js/pull/4119)
 Fix: Avoid group fromObject mutating original data [#4111](https://github.com/kangax/fabric.js/pull/4111)
 
 ### 1.7.16
