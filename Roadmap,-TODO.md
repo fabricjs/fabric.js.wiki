@@ -1,5 +1,5 @@
-- [ ] Object cache (for performance)
-- [ ] WebGL filtering for images
+- [X] Object cache (for performance)
+- [X] WebGL filtering for images ( contributed by shutterstock )
 - [ ] Filtering for normal objects
 - [ ] Promises
 - [x] Object skewing
