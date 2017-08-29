@@ -1,5 +1,8 @@
 ### 2.0.0
 
+beta7:
+- added the versioning to JSON with property version.
+other betas
 - incompat: New filter system with WEBGL.
 - incompat: New Text/IText/Textbox code. Multibyte compatible, more accurate.
 - incompat: RequestAnimationFrame is used for the automatic render calls.
