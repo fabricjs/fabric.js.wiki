@@ -53,6 +53,7 @@ Feel free to add your own!
 * **Geckos** - A card editor [http://www.github.com/gulix/geckos](http://www.github.com/gulix/geckos)
 * **IXXI** - Wall decoration platform [http://create.ixxidesign.com](http://create.ixxidesign.com)
 * **DrawerJs** - A HTML Canvas Editor to build a drawing tool for your own website [https://www.drawerjs.com](https://www.drawerjs.com)
+* **Image Editor** [Tui Component Image Editor](https://github.com/nhnent/tui.image-editor) - An open source, provides apis to edit image - Crop, Flip, Rotation, ...
 
 ### Games
 
@@ -65,5 +66,4 @@ Feel free to add your own!
 ### Demo
 * **Image Segmentation / Background Removal** [Image Eraser](http://www.eraseimage.com/) - An open source angular app that allows use to remove backgrounds from images and perform segmentation inside browser using FabricJS and Superpixel algorithms.
 * **Vector Image Editor** [Fabric.js Editor](https://github.com/danielktaylor/fabric-js-editor) - open source demo project using Fabric.js to build an image editor
-* **Image Editor** [Tui Component Image Editor](https://github.com/nhnent/tui.component.image-editor) - An open source, provides apis to edit image - Crop, Flip, Rotation, ... [demo](http://nhnent.github.io/tui.component.image-editor/1.3.0/tutorial-basic.html)
 * **Online Product Designer Tools** * - [PDP](https://goo.gl/lk9yw2)
