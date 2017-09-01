@@ -53,7 +53,7 @@ Feel free to add your own!
 * **Geckos** - A card editor [http://www.github.com/gulix/geckos](http://www.github.com/gulix/geckos)
 * **IXXI** - Wall decoration platform [http://create.ixxidesign.com](http://create.ixxidesign.com)
 * **DrawerJs** - A HTML Canvas Editor to build a drawing tool for your own website [https://www.drawerjs.com](https://www.drawerjs.com)
-* **Image Editor** [Tui Image Editor](https://github.com/nhnent/tui.image-editor) - An open source, provides apis to edit image - Crop, Flip, Rotation, ...
+* **Image Editor** [Tui Image Editor](https://github.com/nhnent/tui.image-editor) - An open source, provides apis to edit image - Crop, Flip, Rotation, ... [Demo](http://nhnent.github.io/tui.image-editor/latest/tutorial-example01-basic.html)
 
 ### Games
 
