@@ -27,6 +27,7 @@ other betas
 - change: pathOffset does not get exported anymore in path.toObject, toDatalessObject export sourcePath instead of modifying path. [#4108](https://github.com/kangax/fabric.js/pull/4108)
 
 ### 1.7.18
+- Fixed doubling of subtargets for preserveObjectStacking = true [#4297](https://github.com/kangax/fabric.js/pull/4297)
 - Added a dirty set to objects in group destroy.
 
 ### 1.7.17
