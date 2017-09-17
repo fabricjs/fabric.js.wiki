@@ -42,6 +42,7 @@ other betas
 - change: pathOffset does not get exported anymore in path.toObject, toDatalessObject export sourcePath instead of modifying path. [#4108](https://github.com/kangax/fabric.js/pull/4108)
 
 ### 1.7.19
+- Fixed drawing path displacement [#4318](https://github.com/kangax/fabric.js/pull/4318)
 - Fixed the flip of images with scale equally [#4313](https://github.com/kangax/fabric.js/pull/4313)
 - Improved touch detection [#4302](https://github.com/kangax/fabric.js/pull/4302)
 
