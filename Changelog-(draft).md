@@ -46,7 +46,6 @@ other betas
 - Fixed the flip of images with scale equally [#4313](https://github.com/kangax/fabric.js/pull/4313)
 - Improved touch detection [#4302](https://github.com/kangax/fabric.js/pull/4302)
 
-
 ### 1.7.18
 - Fixed doubling of subtargets for preserveObjectStacking = true [#4297](https://github.com/kangax/fabric.js/pull/4297)
 - Added a dirty set to objects in group destroy.
