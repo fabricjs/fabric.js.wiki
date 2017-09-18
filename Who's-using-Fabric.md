@@ -8,6 +8,7 @@ Feel free to add your own!
 * **DesignSoftware.Ninja** — [Responsive web to print and custom t shirt and product design software that works as module with Prestashop and Magento](http://www.designsoftware.ninja/)
 * **MockOla** — [free tool for designing, mocking, and wireframing user interfaces & concepts](https://mockola.com/)
 * **Picturer.me** — [free online vector editor](https://picturer.me/)
+* **WickEditor.com** — [flash-like animation and game creation suite](https://wickeditor.com/)
 * **http://easel.inventables.com/** - [The easiest 3D carving software, free.] (http://easel.inventables.com)
 * **https://www.techforcepro.com** - [Security System floor plan editor](https://www.techforcepro.com)
 * **https://www.ontwerpeencase.nl** -  [Personalize your own phone case or tablet cover with photo or logo!] (https://www.ontwerpeencase.nl)
