@@ -1,5 +1,8 @@
 ### 2.0.0
-
+  - beta8
+    - fix fast type in text loosing some style. [#4339](https://github.com/kangax/fabric.js/pull/4339)
+    - fixed division by zero with lockscaling flip.
+    - added paintFirst ( paint-order with svg support ) [#4303](https://github.com/kangax/fabric.js/pull/4303)
   - beta7
     - added a build flag for not attaching fabric to window [#4199](https://github.com/kangax/fabric.js/pull/4199)
     - removed .active property from objects [#4200](https://github.com/kangax/fabric.js/pull/4200)
