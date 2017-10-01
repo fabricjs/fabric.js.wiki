@@ -1,5 +1,6 @@
 ### 2.0.0
   - beta8
+    - Multi selection key can be configured with an array of keys. [#4363](https://github.com/kangax/fabric.js/pull/4363)
     - fix fast type in text loosing some style. [#4339](https://github.com/kangax/fabric.js/pull/4339)
     - fixed division by zero with lockscaling flip.
     - added paintFirst ( paint-order with svg support ) [#4303](https://github.com/kangax/fabric.js/pull/4303)
