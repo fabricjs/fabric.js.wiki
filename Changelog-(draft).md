@@ -46,6 +46,7 @@ other betas
 - change: pathOffset does not get exported anymore in path.toObject, toDatalessObject export sourcePath instead of modifying path. [#4108](https://github.com/kangax/fabric.js/pull/4108)
 
 ### 1.7.20
+- Fixed free drawing and direction of start/end points.
 - Fixed noScaleCache from stop refreshing cache of not transforming objects [#4358](https://github.com/kangax/fabric.js/pull/4358)
 
 ### 1.7.19
