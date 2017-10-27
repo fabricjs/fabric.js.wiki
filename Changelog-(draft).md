@@ -1,5 +1,10 @@
 ### 2.0.0
   - beta8
+    - Fix object.move when in active selection [#4394]
+    - Memoize calcTransformMatrix function [#4418]
+    - Make _set flag object as dirty just when a real change happen [#4415]
+    - Add browserShadowBlurConstant to adjust shadowBlur value [#4413]
+    - Fix set element not clearing the cacheTexture. [#4410]
     - Multi selection key can be configured with an array of keys. [#4363](https://github.com/kangax/fabric.js/pull/4363)
     - fix fast type in text loosing some style. [#4339](https://github.com/kangax/fabric.js/pull/4339)
     - fixed division by zero with lockscaling flip.
