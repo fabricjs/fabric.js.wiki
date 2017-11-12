@@ -1,5 +1,6 @@
 ### 2.0.0
   - rc1
+    - Added justify-left justify-right and justify-center [#4437](https://github.com/kangax/fabric.js/pull/4437)
     - Fix Group fromObject and subTargetCheck [#4454](https://github.com/kangax/fabric.js/pull/4454)
     - Fix regression on IMG from SVG [#4450](https://github.com/kangax/fabric.js/pull/4450)
     - Remove cache dimensions together with canvas [#4453](https://github.com/kangax/fabric.js/pull/4453)
