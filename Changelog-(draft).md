@@ -1,5 +1,6 @@
 ### 2.0.0
   - rc1
+    - Remove cache dimensions together with canvas [#4453](https://github.com/kangax/fabric.js/pull/4453)
     - Fixed some fuzzyness cases for cache [#4452](https://github.com/kangax/fabric.js/pull/4452)
     - Fixed resize filter for webgl [#4426](https://github.com/kangax/fabric.js/pull/4426)
     - Stop searching target during a mouse move with a transform [#4442](https://github.com/kangax/fabric.js/pull/4442)
