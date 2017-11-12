@@ -1,5 +1,6 @@
 ### 2.0.0
   - rc1
+    - Fix regression on IMG from SVG [#4450](https://github.com/kangax/fabric.js/pull/4450)
     - Remove cache dimensions together with canvas [#4453](https://github.com/kangax/fabric.js/pull/4453)
     - Fixed some fuzzyness cases for cache [#4452](https://github.com/kangax/fabric.js/pull/4452)
     - Fixed resize filter for webgl [#4426](https://github.com/kangax/fabric.js/pull/4426)
@@ -57,7 +58,9 @@ other betas
 - change: pathOffset does not get exported anymore in path.toObject, toDatalessObject export sourcePath instead of modifying path. [#4108](https://github.com/kangax/fabric.js/pull/4108)
 
 ### 1.7.20
-- Fixed free drawing and direction of start/end points.
+- BACKPORT cache canvas deletion fix
+- BACKPORT cache fuzzyness fix
+- BACKPORT Fixed free drawing and direction of start/end points.
 - Fixed noScaleCache from stop refreshing cache of not transforming objects [#4358](https://github.com/kangax/fabric.js/pull/4358)
 
 ### 1.7.19
