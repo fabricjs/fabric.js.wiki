@@ -1,5 +1,10 @@
 ### 2.0.0
-  - beta8
+  - rc1
+    - Fixed some fuzzyness cases for cache [#4452](https://github.com/kangax/fabric.js/pull/4452)
+    - Fixed resize filter for webgl [#4426](https://github.com/kangax/fabric.js/pull/4426)
+    - Stop searching target during a mouse move with a transform [#4442](https://github.com/kangax/fabric.js/pull/4442)
+    - safeguard shaders for non supported precisions [#4433](https://github.com/kangax/fabric.js/pull/4433)
+    - fix insert and remove style for edge cases [#4420](https://github.com/kangax/fabric.js/pull/4420)
     - Fix object.move when in active selection [#4394](https://github.com/kangax/fabric.js/pull/4394)
     - Memoize calcTransformMatrix function [#4418](https://github.com/kangax/fabric.js/pull/4418)
     - Make _set flag object as dirty just when a real change happen [#4415](https://github.com/kangax/fabric.js/pull/4415)
