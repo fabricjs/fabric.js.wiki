@@ -1,5 +1,6 @@
 ### 2.0.0
   - rc1
+    - Fix Group fromObject and subTargetCheck [#4454](https://github.com/kangax/fabric.js/pull/4454)
     - Fix regression on IMG from SVG [#4450](https://github.com/kangax/fabric.js/pull/4450)
     - Remove cache dimensions together with canvas [#4453](https://github.com/kangax/fabric.js/pull/4453)
     - Fixed some fuzzyness cases for cache [#4452](https://github.com/kangax/fabric.js/pull/4452)
@@ -58,6 +59,7 @@ other betas
 - change: pathOffset does not get exported anymore in path.toObject, toDatalessObject export sourcePath instead of modifying path. [#4108](https://github.com/kangax/fabric.js/pull/4108)
 
 ### 1.7.20
+- BACKPORT Group from object and subTargetCheck fix
 - BACKPORT cache canvas deletion fix
 - BACKPORT cache fuzzyness fix
 - BACKPORT Fixed free drawing and direction of start/end points.
