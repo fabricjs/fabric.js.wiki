@@ -1,5 +1,6 @@
 ### 2.0.0
   - rc1
+    - Solved 2 perfomances problems with textbox [#4465](https://github.com/kangax/fabric.js/pull/4465)
     - Added justify-left justify-right and justify-center [#4437](https://github.com/kangax/fabric.js/pull/4437)
     - Fix Group fromObject and subTargetCheck [#4454](https://github.com/kangax/fabric.js/pull/4454)
     - Fix regression on IMG from SVG [#4450](https://github.com/kangax/fabric.js/pull/4450)
