@@ -1,6 +1,9 @@
 ### 2.0.0
   - rc1
-    - Solved 2 perfomances problems with textbox [#4465](https://github.com/kangax/fabric.js/pull/4465)
+    - Remove node specific code [#4470](https://github.com/kangax/fabric.js/pull/4470)
+    - Improved Canvas.dispose code to leak less memory [#4471](https://github.com/kangax/fabric.js/pull/4471)
+    - Remove extra padding of cache when upper limited [#4467](https://github.com/kangax/fabric.js/pull/4467)
+    - Solved 2 perfomances problems with textbox [#4466](https://github.com/kangax/fabric.js/pull/4466) [#4465](https://github.com/kangax/fabric.js/pull/4465)
     - Added justify-left justify-right and justify-center [#4437](https://github.com/kangax/fabric.js/pull/4437)
     - Fix Group fromObject and subTargetCheck [#4454](https://github.com/kangax/fabric.js/pull/4454)
     - Fix regression on IMG from SVG [#4450](https://github.com/kangax/fabric.js/pull/4450)
