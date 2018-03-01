@@ -1,3 +1,8 @@
+### 2.2.0
+  - Added: Text superScript and subScript support [#4421](https://github.com/kangax/fabric.js/pull/4421)
+  - Fixed: negative kerning support (Pacifico font) [#4421](https://github.com/kangax/fabric.js/pull/4421)
+  - Fixed: removing text on mousedown should be safe now [#4421](https://github.com/kangax/fabric.js/pull/4421)
+ 
 ### 2.1.0
   - Added: Drag and drop event binding [#4421](https://github.com/kangax/fabric.js/pull/4421)
   - Fixed: isEmptyStyle implementation for TextBox [#4762](https://github.com/kangax/fabric.js/pull/4762)
