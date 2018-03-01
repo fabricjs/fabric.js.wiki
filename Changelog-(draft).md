@@ -1,7 +1,8 @@
 ### 2.2.0
-  - Added: Text superScript and subScript support [#4421](https://github.com/kangax/fabric.js/pull/4421)
-  - Fixed: negative kerning support (Pacifico font) [#4421](https://github.com/kangax/fabric.js/pull/4421)
-  - Fixed: removing text on mousedown should be safe now [#4421](https://github.com/kangax/fabric.js/pull/4421)
+  - Added: Text superScript and subScript support [#4765](https://github.com/kangax/fabric.js/pull/4765)
+  - Fixed: negative kerning support (Pacifico font) [#4772](https://github.com/kangax/fabric.js/pull/4772)
+  - Fixed: removing text on mousedown should be safe now [#4774](https://github.com/kangax/fabric.js/pull/4774)
+  - Improved: pass to inner functions the parameter calculate coords in isOnscreen [#4763](https://github.com/kangax/fabric.js/pull/4763)
  
 ### 2.1.0
   - Added: Drag and drop event binding [#4421](https://github.com/kangax/fabric.js/pull/4421)
