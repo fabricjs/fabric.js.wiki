@@ -1,4 +1,5 @@
 ### 2.2.0
+  - Fixed: super/sub script svg export [#4780](https://github.com/kangax/fabric.js/pull/4780)
   - Added: Text superScript and subScript support [#4765](https://github.com/kangax/fabric.js/pull/4765)
   - Fixed: negative kerning support (Pacifico font) [#4772](https://github.com/kangax/fabric.js/pull/4772)
   - Fixed: removing text on mousedown should be safe now [#4774](https://github.com/kangax/fabric.js/pull/4774)
