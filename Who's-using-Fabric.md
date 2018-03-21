@@ -3,6 +3,7 @@ This is a list of sites/apps/games using Fabric.js as well as user-submitted exa
 Feel free to add your own!
 
 ### Sites/Apps
+* **Maglr.com** — [Turn content into visual & interactive stories- maglr.com](https://maglr.com)
 * **muddii** — [A design tool combined with other productivity features in one app - muddii.com](https://muddii.com)
 * **Ludus** — [A limitless presentation tool for designers](https://ludus.one)
 * **BrainFans.com** — [Create your own brain teasers, use logic & creativity, earn points (see creator in the menu)](http://www.brainfans.com/)
