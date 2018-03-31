@@ -1,3 +1,12 @@
+### 2.2.3
+
+  - fix: Make the background of canvas cover all SVG in toSVG export #4852
+  - fix: Added startAngle to cacheProperties for fabric.Circle #4875
+  - fix: Rerender all the content of upperCanvas if canvas gets resized #4850
+  - fix: Remove references to context when disposing #4846
+  - improvements: Added single quoting to font names in toSVG #4840
+  - improvements: Added reserved space to wrapLine functionality #4841
+
 ### 2.2.2
 
   - Fixed: Applying filters to an image will invalidate its cache [#4828](https://github.com/kangax/fabric.js/pull/4828)
