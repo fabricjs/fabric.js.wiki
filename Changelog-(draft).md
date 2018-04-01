@@ -1,4 +1,6 @@
 ### 2.2.3
+  
+  - fix: text toSVG export with multiple spaces in safari #4880
   - fix: setSrc reset width and height on images #4877
   - improvements: Removed forced origin swap when rotating #4878
   - fix: Make the background of canvas cover all SVG in toSVG export #4852
