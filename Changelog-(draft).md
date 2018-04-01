@@ -1,5 +1,6 @@
 ### 2.2.3
 
+  - improvements: Removed forced origin swap when rotating #4878
   - fix: Make the background of canvas cover all SVG in toSVG export #4852
   - fix: Added startAngle to cacheProperties for fabric.Circle #4875
   - fix: Rerender all the content of upperCanvas if canvas gets resized #4850
