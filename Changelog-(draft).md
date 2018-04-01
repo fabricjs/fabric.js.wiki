@@ -1,5 +1,6 @@
 ### 2.2.3
   
+  - improvement: text fromSVG import char-spacing attribute #3718
   - fix: text toSVG export with multiple spaces in safari #4880
   - fix: setSrc reset width and height on images #4877
   - improvements: Removed forced origin swap when rotating #4878
