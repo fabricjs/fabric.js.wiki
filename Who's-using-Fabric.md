@@ -3,6 +3,7 @@ This is a list of sites/apps/games using Fabric.js as well as user-submitted exa
 Feel free to add your own!
 
 ### Sites/Apps
+* **Shutterstock.com** — [The Simple Way to Impressive Designs](https://shutterstock.com/editor)
 * **Maglr.com** — [Turn content into visual & interactive stories- maglr.com](https://maglr.com)
 * **muddii** — [A design tool combined with other productivity features in one app - muddii.com](https://muddii.com)
 * **Ludus** — [A limitless presentation tool for designers](https://ludus.one)
