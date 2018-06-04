@@ -62,7 +62,7 @@ Feel free to add your own!
 * **DrawerJs** - A HTML Canvas Editor to build a drawing tool for your own website [https://www.drawerjs.com](https://www.drawerjs.com)
 * **Blossom Books** - [Design your own Yearbook!](https://www.blossom-books.com/) [https://www.blossom-books.com/]
 * **Image Editor** [Tui Image Editor](https://github.com/nhnent/tui.image-editor) - An open source, provides apis to edit image - Crop, Flip, Rotation, ... [Demo](http://nhnent.github.io/tui.image-editor/latest/tutorial-example01-basic.html)
-
+* **Case Company** - [Case designer] (http://www.casecompany.world)
 ### Games
 
 * **Falsy Values Tetris** — [Tetris game themed as Falsy Values conference](http://blog.end3r.com/stuff/falsyvalues/fabrictetris/tetris.html)
