@@ -3,6 +3,7 @@ This is a list of sites/apps/games using Fabric.js as well as user-submitted exa
 Feel free to add your own!
 
 ### Sites/Apps
+* **CleverBrush** - [Web vector editor, and photo gift builder solution](https://www.cleverbrush.com)
 * **stardustday** - [Create outstanding wedding websites](https://www.stardustday.com)
 * **TutorOcean** - [Connecting students and tutors worldwide](https://www.tutorocean.com)
 * **Shutterstock.com** — [The Simple Way to Impressive Designs](https://shutterstock.com/editor)
