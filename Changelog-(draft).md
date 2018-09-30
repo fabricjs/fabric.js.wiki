@@ -1,3 +1,14 @@
+### 2.4.1
+
+Fix: Avoid enterEditing if another object is the activeObject #5261
+Fix: clipPath enliving for Image fromObject #5279
+Fix: toDataURL and canvas clipPath #5278
+Fix: early return if no xml is available #5263
+Fix: clipPath svg parsing in nodejs #5262
+Fix: Avoid running selection logic on mouse up #5259
+Fix: fix font size parsing on SVG #5258
+Fix: Avoid extra renders on mouseUp/Down #5256
+
 ### 2.4.0
 - Add: Add clipPath support for canvas and svg import/export. Low compatibility yet
 
