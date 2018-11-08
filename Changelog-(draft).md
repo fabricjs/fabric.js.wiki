@@ -1,3 +1,6 @@
+### 2.4.4
+
+- Improvement: Better gradients parsing with xlink:href[#5357](https://github.com/fabricjs/fabric.js/pull/5357)
 
 ### 2.4.3
 
