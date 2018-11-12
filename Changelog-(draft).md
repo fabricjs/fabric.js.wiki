@@ -1,5 +1,5 @@
 ### 2.4.4
-
+- Fix: do not mark objects as invisible if strokeWidth is > 0 [#5382](https://github.com/fabricjs/fabric.js/pull/5382)
 - Improvement: Better gradients parsing with xlink:href[#5357](https://github.com/fabricjs/fabric.js/pull/5357)
 
 ### 2.4.3
