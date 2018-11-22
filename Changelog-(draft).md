@@ -1,4 +1,5 @@
 ### 2.4.4
+- Fix: restore draggability of small objects [#5379](https://github.com/fabricjs/fabric.js/pull/5379)
 - Improvement: Added strokeDashOffset to objects and from SVG import. [#5398](https://github.com/fabricjs/fabric.js/pull/5398)
 - Fix: do not mark objects as invisible if strokeWidth is > 0 [#5382](https://github.com/fabricjs/fabric.js/pull/5382)
 - Improvement: Better gradients parsing with xlink:href[#5357](https://github.com/fabricjs/fabric.js/pull/5357)
