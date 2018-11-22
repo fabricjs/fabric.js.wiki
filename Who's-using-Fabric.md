@@ -66,6 +66,9 @@ Feel free to add your own!
 * **Image Editor** [Tui Image Editor](https://github.com/nhnent/tui.image-editor) - An open source, provides apis to edit image - Crop, Flip, Rotation, ... [Demo](http://nhnent.github.io/tui.image-editor/latest/tutorial-example01-basic.html)
 * **Case Company** - [Case designer] (http://www.casecompany.world)
 * **nugsexpress.com** - [Custom Mugs] (https://www.mugsexpress.com)
+* **StoneyCreekWinePress.com** — [Create your own custom wine labels](http://www.stoneycreekwinepress.com/labelmaker-pro)
+* **CustomWineSource.com** — [Order wine with your own custom labels](http://www.customwinesource.com/labelmaker-pro)
+* **CustomLabelShop.com** — [Create labels for beer, jam, honey, and more](http://www.customlabelshop.com/labelmaker-pro)
 ### Games
 
 * **Falsy Values Tetris** — [Tetris game themed as Falsy Values conference](http://blog.end3r.com/stuff/falsyvalues/fabrictetris/tetris.html)
