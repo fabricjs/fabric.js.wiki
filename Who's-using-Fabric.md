@@ -3,7 +3,8 @@ This is a list of sites/apps/games using Fabric.js as well as user-submitted exa
 Feel free to add your own!
 
 ### Sites/Apps
-* **Adforcent** - [Design ads and coupons and print them with receipts](https://adforcent.com) **LumenCanvas** - [Free drawing tool](http://lumencanvas.com)
+* **Adforcent** - [Design ads and coupons and print them with receipts](https://adforcent.com) 
+**LumenCanvas** - [Free drawing tool](http://lumencanvas.com)
 * **CleverBrush** - [Web vector editor, and photo gift builder solution](https://www.cleverbrush.com)
 * **stardustday** - [Create outstanding wedding websites](https://www.stardustday.com)
 * **TutorOcean** - [Connecting students and tutors worldwide](https://www.tutorocean.com)
