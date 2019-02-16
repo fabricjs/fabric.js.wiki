@@ -3,6 +3,7 @@ This is a list of sites/apps/games using Fabric.js as well as user-submitted exa
 Feel free to add your own!
 
 ### Sites/Apps
+* **Grateful.today** - [Express gratitude by overlaying stickers over your photos.](https://grateful.today) 
 * **Adforcent** - [Design ads and coupons and print them with receipts](https://adforcent.com) 
 * **LumenCanvas** - [Free drawing tool](http://lumencanvas.com)
 * **CleverBrush** - [Web vector editor, and photo gift builder solution](https://www.cleverbrush.com)
