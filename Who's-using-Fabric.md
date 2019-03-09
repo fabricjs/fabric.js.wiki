@@ -72,6 +72,7 @@ Feel free to add your own!
 * **CustomWineSource.com** — [Order wine with your own custom labels](http://www.customwinesource.com/labelmaker-pro)
 * **CustomLabelShop.com** — [Create labels for beer, jam, honey, and more](http://www.customlabelshop.com/labelmaker-pro)
 * **Gardena Germany** — [Garden planner](https://my-garden.gardena.com/de)
+* **ImageMasker** — ["Image masker" for /r/PictureGame](https://imagemasker.github.io/)
 
 ### Games
 * **Falsy Values Tetris** — [Tetris game themed as Falsy Values conference](http://blog.end3r.com/stuff/falsyvalues/fabrictetris/tetris.html)
