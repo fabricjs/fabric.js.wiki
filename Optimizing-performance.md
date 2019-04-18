@@ -27,4 +27,4 @@ When adding or removing large number of objects, you can use `renderOnAddRemove`
 
 ### object.visible=false
 
-Shapes outside canvas drawing area still take time to render. This is a [native canvas limitation](https://code.google.com/p/chromium/issues/detail?id=275460). You can improve performance by setting objects' visibility to `false` at times like this.
+Shapes outside canvas drawing area still take time to render. This is a [native canvas limitation](https://code.google.com/p/chromium/issues/detail?id=275460) (as of 2013-09-19 this was marked as fixed, needs to be tested with fabricjs to confirm if this is still an issue) . You can improve performance by setting objects' visibility to `false` at times like this.
