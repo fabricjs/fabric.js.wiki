@@ -73,6 +73,7 @@ Feel free to add your own!
 * **CustomLabelShop.com** — [Create labels for beer, jam, honey, and more](http://www.customlabelshop.com/labelmaker-pro)
 * **Gardena Germany** — [Garden planner](https://my-garden.gardena.com/de)
 * **ImageMasker** — ["Image masker" for /r/PictureGame](https://imagemasker.github.io/)
+* **Online Seating Wedding Planner** *  — [Seating planner](https://www.seatingplanner.co.uk)
 
 ### Games
 * **Falsy Values Tetris** — [Tetris game themed as Falsy Values conference](http://blog.end3r.com/stuff/falsyvalues/fabrictetris/tetris.html)
