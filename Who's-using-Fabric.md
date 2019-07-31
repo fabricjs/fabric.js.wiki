@@ -77,6 +77,7 @@ Feel free to add your own!
 * **ImageMasker** — ["Image masker" for /r/PictureGame](https://imagemasker.github.io/)
 * **Online Seating Wedding Planner** *  — [Seating planner](https://www.seatingplanner.co.uk)
 * **My Canvas** — [My canvas is an online painting canvas with an advanced tool that allows you to draw your drawing online.](https://mycanvas.ir/en/)
+* **dsign4you.com** — [Sportswear product design configurator with real-time 3D view](https://dsign4you.com/3d)
 ### Games
 * **Falsy Values Tetris** — [Tetris game themed as Falsy Values conference](http://blog.end3r.com/stuff/falsyvalues/fabrictetris/tetris.html)
 * **Roll20** - [HTML5 virtual tabletop for playing pen and paper games/RPGs online](http://roll20.net)
