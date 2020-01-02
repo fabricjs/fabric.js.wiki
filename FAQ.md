@@ -36,9 +36,9 @@ canvas.backgroundColor = 'red';
 canvas.backgroundColor = rgba(0, 255, 0, 0.5);
 ```
 
-## How can I clip canvas area?
+## How can I clip the canvas area?
 
-Using "clipTo" property of `fabric.Element` instance:
+As of version 2.4.0, clipping is performed using the new `clipPath` property, which is covered in-depth in the 4-part [ClipPath Guide](http://fabricjs.com/clippath-part1). For versions prior to 2.4.0, the `clipTo` property can be used as follows:
 
 ```javascript
 canvas.clipTo = function(ctx) {
