@@ -9,22 +9,33 @@ canvas.item(0); // first item
 canvas.item(1); // second item
 ```
 
-## How can I change object's properties?
+## How can I change the order of objects on the canvas?
 
-Using `fabric.Object#set` method or one of the set* methods — `setFill`, `setWidth`, `setHeight`, `setOpacity`, etc.
+By default, selecting an object on your canvas will bring it to the front. This can be changed by setting `canvas.preserveObjectStacking = true;`
+
+The order of objects on your canvas is determined by that object's position in your canvas's object array (there is currently no z-index support for overriding an object's display order). An object's position within the stack can be changed using the following methods:
 
 ```javascript
-// changing dimension
-rect.set('width', 100).set('height', 50);
-// or
-rect.set({ width: 100, height: 50 });
-// update the bounding rect after changing dimension
-rect.setCoords();
-
-// other properties
-rect.setFill('red');
-rect.setOpacity(0.5);
+obj.bringToFront(); // brings the object to the top of the stacking order
+obj.bringForward(); // brings the object up in the stacking order
+obj.sendToBack(); // sends the object to the bottom of the stacking order
+obj.sendBackward(); // sends the object down in the stacking order
+obj.moveTo(n); // sends the object to a specific index in the stacking order
 ```
+
+## How can I change an object's properties?
+
+An object's properties can be changed using the `fabric.Object#set` method.
+
+```javascript
+// properties can be set individually
+obj.set('width', 100);
+// or chained together
+obj.set('width', 100).set('height', 50);
+// or passed as an object with several properties
+obj.set({ width: 100, height: 50, fill: 'red' });
+```
+After changing any property that affects the position of the object's controls, be sure to call `obj.setCoords()` to recalculate that object's bounding rectangle. See [When to call setCoords](/fabricjs/fabric.js/wiki/When-to-call-setCoords) for more info.
 
 ## How can I change background color of canvas area?
 
