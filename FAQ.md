@@ -19,7 +19,7 @@ The order of objects on your canvas is determined by that object's position in y
 obj.bringToFront(); // brings the object to the top of the stacking order
 obj.bringForward(); // brings the object up in the stacking order
 obj.sendToBack(); // sends the object to the bottom of the stacking order
-obj.sendBackward(); // sends the object down in the stacking order
+obj.sendBackwards(); // sends the object down in the stacking order
 obj.moveTo(n); // sends the object to a specific index in the stacking order
 ```
 
