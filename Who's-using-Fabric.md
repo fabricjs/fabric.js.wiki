@@ -23,8 +23,8 @@ Feel free to add your own!
 * **https://www.techforcepro.com** - [Security System floor plan editor](https://www.techforcepro.com)
 * **https://www.ontwerpeencase.nl** -  [Personalize your own phone case or tablet cover with photo or logo!] (https://www.ontwerpeencase.nl)
 * **http://www.mycovercreator.com** - Design your [Facebook cover with Social Cover Creator!] (http://www.mycovercreator.com)
-* **https://www.polymi.com ** - Create banners for [Facebook Mobile App Installs] (https://www.polymi.com/#!/projects/558235fada90df12005870c0/creative-templates), [Twitter Mobile App Installs] (https://www.polymi.com/#!/projects/558235f8da90df12005870bf/creative-templates) and more
-* **http://thunderify.com/quick_flyer.php ** - [Flyer maker using fabric, kinetic libraries. 100s of templates] (http://thunderify.com)
+* **https://www.polymi.com** - Create banners for [Facebook Mobile App Installs](https://www.polymi.com/#!/projects/558235fada90df12005870c0/creative-templates), [Twitter Mobile App Installs](https://www.polymi.com/#!/projects/558235f8da90df12005870bf/creative-templates) and more
+* **http://thunderify.com/quick_flyer.php** - [Flyer maker using fabric, kinetic libraries. 100s of templates](http://thunderify.com)
 * **13thandmars.com** — [Nice Planet, Killer t-shirts - best crowdfunding t-shirts site](http://13thandmars.com/)
 * **productsdesignercanvas.com** — [HTML5 Online Product Designer Tool for Magento](http://productsdesignercanvas.com)
 * **Printio.ru** — [Interactive apparel design editor](http://printio.ru/tees/new/)
@@ -60,7 +60,7 @@ Feel free to add your own!
 * **RealisticDropcard** - [Make custom dollar bills](http://www.realisticdropcard.com)
 * **Signomatic** - [Design a Custom Sign Online](http://www.signomatic.eu)
 * **Straight Outta Somewhere** - [http://straightouttasomewhere.com/] (http://www.straightouttasomewhere.com/)
-* **#MambaDay** - [http://web.nike.com/kobemamba] (http://web.nike.com/kobemamba/index.html)
+* **MambaDay** - [http://web.nike.com/kobemamba] (http://web.nike.com/kobemamba/index.html)
 * **Equinox - Who are you?** [https://whoareyou.equinox.com/] (https://whoareyou.equinox.com/)
 * **Geckos** - A card editor [http://www.github.com/gulix/geckos](http://www.github.com/gulix/geckos)
 * **IXXI** - Wall decoration platform [http://create.ixxidesign.com](http://create.ixxidesign.com)
@@ -74,7 +74,7 @@ Feel free to add your own!
 * **CustomLabelShop.com** — [Create labels for beer, jam, honey, and more](http://www.customlabelshop.com/labelmaker-pro)
 * **Gardena Germany** — [Garden planner](https://my-garden.gardena.com/de)
 * **ImageMasker** — ["Image masker" for /r/PictureGame](https://imagemasker.github.io/)
-* **Online Seating Wedding Planner** *  — [Seating planner](https://www.seatingplanner.co.uk)
+* **Online Seating Wedding Planner**  — [Seating planner](https://www.seatingplanner.co.uk)
 * **My Canvas** — [My canvas is an online painting canvas with an advanced tool that allows you to draw your drawing online.](https://mycanvas.ir/en/)
 * **dsign4you.com** — [Sportswear product design configurator with real-time 3D view](https://dsign4you.com/3d)
 ### Games
