@@ -6,7 +6,7 @@
 - [ ] Support for multiple layers (for performance)
 - [ ] Support for re-rendering only changed part of a screen (for performance)
 - [ ] Curved text
-- [ ] Text word-spacing
+- [x] Text word-spacing
 - [x] Letter-spacing
 - [ ] Stamp tool [like here](https://sketch.io/sketchpad/)
 - [ ] WebGL renderer
