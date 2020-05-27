@@ -5,3 +5,5 @@
 - When mouse/touch based multi-selection has the wrong offset on canvas, you can fix it with `canvas.calcOffset()`. This usually happens when the canvas' position in a document is changed _after_ the canvas is initialized (e.g. if there was an image before that was loaded).
 
 - When approaching fabric version 1.7.0 and up you should read this short description of how object caching works: [Object Caching](http://fabricjs.com/fabric-object-caching)
+
+- When trying to change the value in a textbox on mobile, users need to double-tap in the same spot to enter edit mode - otherwise it just moves the textbox.
