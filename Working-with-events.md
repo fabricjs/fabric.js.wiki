@@ -1,3 +1,6 @@
+## Note
+The events listed below were out of date, please refer to [http://fabricjs.com/v2-breaking-changes-2](http://fabricjs.com/v2-breaking-changes-2).
+
 ## Introduction
 
 Fabric exposes a number of events to allow for extensibility and decoupled functionality. To subscribe to events of a particular canvas instance, use its `on` method. If you wish to fire an event on a canvas, use its `trigger` method. The same goes for instances of fabric.Object.
