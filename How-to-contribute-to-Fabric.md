@@ -70,6 +70,12 @@ When fixing bugs or adding new features, it's highly advisable to add a correspo
 > npm test
 ```
 
+You can run specific tests like so:
+
+```sh
+>  npm test -- --filter fabric.util.animate
+```
+
 ## Adding documentation
 
 Fabric uses [JSDoc](http://usejsdoc.org/)-style documentation, right in the code. After adding or updating certain documentation, please open a pull request. You can also add or update a page on Fabric's [github wiki](https://github.com/kangax/fabric.js/wiki).
