@@ -5,8 +5,13 @@ Here's my gumped up monkey hack:
     var canvas = new fabric.Canvas('c');
         // Monkey patch in support for anim parameter
         fabric.Object.prototype.toObject = (function (toObject) {
-            return function () {
+            return function (additionalProperties) {
+                const obj = additionalProperties.reduce((acc, key) => {
+                    acc[key] = this[key];
+                    return acc;
+                }, {});
                 return fabric.util.object.extend(toObject.call(this), {
+                    ...obj,
                     anim: this.anim
                 });
             };
