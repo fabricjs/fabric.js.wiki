@@ -10,7 +10,7 @@ const text = new fabric.Text(an.text, {
 canvas.add(text);
 ```
 
-Sometimes, you want to add an additional properties (e.g. `id`) to an element.
+Sometimes, you want to add additional properties (e.g. `id`) to an element.
 
 ```js
 const text = new fabric.Text(an.text, {
