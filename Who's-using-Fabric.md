@@ -77,7 +77,7 @@ Feel free to add your own!
 * **ImageMasker** — ["Image masker" for /r/PictureGame](https://imagemasker.github.io/)
 * **Online Seating Wedding Planner**  — [Seating planner](https://www.seatingplanner.co.uk)
 * **My Canvas** — [My canvas is an online painting canvas with an advanced tool that allows you to draw your drawing online.](https://mycanvas.ir/en/)
-* **dsign4you.com** — [Sportswear product design configurator with real-time 3D view](https://dsign4you.com/3d)
+* **dsign4you.com** — [Sportswear product design configurator with real-time 3D view](http://dsign4you.com/3d/?set=1&lang=en&design=30316&semi=false)
 * **colomio.com** — [custom coloring pages and books](https://www.colomio.com)
 * **happycolorz.de** — [calendar maker and template designer](https://www.happycolorz.de)
 ### Games
