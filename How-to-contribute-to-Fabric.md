@@ -1,8 +1,7 @@
 ## Filing bugs
 
-If you think you found a bug in Fabric, please [create a jsfiddle](http://jsfiddle.net) with a minimal test case, demonstrating the bug.
-In jsfiddle please link to the latest version of [Fabric.js file] - add the url to external resources (please use "rawgithub.com/" instead of "raw.github.com/". [Why?](https://rawgithub.com/)).
-You can then [create an issue](https://github.com/kangax/fabric.js/issues/new) with the link to jsfiddle. If you're unsure about something, it's best to create a post on [Fabric's google group](groups.google.com/forum/?fromgroups#!forum/fabricjs) where someone might clarify some of the things.
+If you think you found a bug in Fabric file an [issue](https://github.com/fabricjs/fabric.js/issues). Please take time to search through existing issues that might solve or describe the issue you are facing. This is vital to prevent spamming of maintainers and keep the community in a good state. Make sure you create a minimal and immediate test case, demonstrating the bug, with relevant explanations. It should be extremely **easy** for someone to understand your bug and reproduce it. Bug templates can be found within the bug report form. Without these requirements issues will be closed.
+If you're unsure about something, it's best to start a [discussion](https://github.com/fabricjs/fabric.js/discussions) or create a post on [Fabric's google group](groups.google.com/forum/?fromgroups#!forum/fabricjs) where someone might clarify some of the things.
 
 ## Patching a bug or adding feature
 
@@ -60,24 +59,23 @@ function capitalize(string) {
 1. [Install Node.js](https://github.com/joyent/node/wiki/Installation)
 2. Build distribution file
 ```sh
-node build.js modules=ALL exclude=gestures
+npm run build
 ```
 
 ## Testing fabric
+Fabric has 2 test suites: 
+- `unit` testing logic and state
+- `visual` testing visual outcome against image refs
 When fixing bugs or adding new features, it's highly advisable to add a corresponding unit test (under /test/unit, and under corresponding module). Fabric uses [QUnit](http://qunitjs.com/) for unit tests. You can run entire test suite like so (from within Fabric's root directory):
 
 ```sh
 > npm test
-```
-
-You can run specific tests like so:
-
-```sh
->  npm test -- --filter fabric.util.animate
+// checkout cmd options
+> npm test -- --help
 ```
 
 ## Adding documentation
 
-Fabric uses [JSDoc](http://usejsdoc.org/)-style documentation, right in the code. After adding or updating certain documentation, please open a pull request. You can also add or update a page on Fabric's [github wiki](https://github.com/kangax/fabric.js/wiki).
+Fabric uses [JSDoc](http://usejsdoc.org/)-style documentation, right in the code. After adding or updating certain documentation, please open a pull request. You can also add or update a page on Fabric's [github wiki](https://github.com/fabric/fabric.js/wiki).
 
-[Fabric.js file]: https://github.com/kangax/fabric.js/blob/master/dist/fabric.js
+[Fabric.js file](https://github.com/fabric/fabric.js/blob/master/dist/fabric.js)
