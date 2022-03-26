@@ -1,11 +1,11 @@
 - [X] Object cache (for performance)
 - [X] WebGL filtering for images ( contributed by shutterstock )
 - [ ] Filtering for normal objects
-- [ ] Promises
+- [x] Promises
 - [x] Object skewing
 - [ ] Support for multiple layers (for performance)
 - [ ] Support for re-rendering only changed part of a screen (for performance)
-- [ ] Curved text
+- [x] Curved text
 - [x] Text word-spacing
 - [x] Letter-spacing
 - [ ] Stamp tool [like here](https://sketch.io/sketchpad/)
