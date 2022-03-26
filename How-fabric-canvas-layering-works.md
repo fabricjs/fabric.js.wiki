@@ -22,9 +22,9 @@ The order of various physical and functional "layers" of canvas:
 ```text
 after:render callback     // canvas.on('after:render', function(){ ... })
          ^
-canvas overlay image      // canvas.overlayImage
+canvas overlay image      // canvas.overlayImage/Color
          ^
-canvas clipped area       // canvas.clipTo
+canvas clipped area       // canvas.clipPath
          ^
 canvas object selection   // (only visually represented)
          ^
