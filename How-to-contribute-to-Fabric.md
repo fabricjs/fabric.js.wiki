@@ -26,11 +26,11 @@ Before filing a bug or adding a patch, you might want to get familiar with Fabri
 
 gotchas:
 
-- https://github.com/kangax/fabric.js/wiki/Fabric-gotchas
+- https://github.com/fabric/fabric.js/wiki/Fabric-gotchas
 
 or just general notes:
 
-- [wiki pages](https://github.com/kangax/fabric.js/wiki)
+- [wiki pages](https://github.com/fabric/fabric.js/wiki)
 
 ## Code style, notes
 
