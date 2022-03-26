@@ -1,3 +1,4 @@
+- Checkout the [CONTRIBUTING Guide](https://github.com/fabricjs/fabric.js/blob/master/CONTRIBUTING.md)
 - Improving [documentation](http://fabricjs.com/docs/)
 - Finding SVG failures (in [existing suite](http://fabricjs.com/svg_rendering/) or elsewhere)
 - Finding [test failures](http://fabricjs.com/test/) (general or in specific browsers)
