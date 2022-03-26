@@ -80,3 +80,6 @@ When fixing bugs or adding new features, it's highly advisable to add a correspo
 Fabric uses [JSDoc](http://usejsdoc.org/)-style documentation, right in the code. After adding or updating certain documentation, please open a pull request. You can also add or update a page on Fabric's [github wiki](https://github.com/fabric/fabric.js/wiki).
 
 [Fabric.js file](https://github.com/fabric/fabric.js/blob/master/dist/fabric.js)
+
+
+**Checkout the [CONTRIBUTING Guide](https://github.com/fabricjs/fabric.js/blob/master/CONTRIBUTING.md)**
