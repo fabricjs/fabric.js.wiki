@@ -65,8 +65,8 @@ npm run build
 
 ## Testing fabric
 Fabric has 2 test suites: 
-- `unit` testing logic and state
-- `visual` testing visual outcome against image refs
+- `unit` suite testing logic and state
+- `visual` suite testing visual outcome against image refs
 When fixing bugs or adding new features, it's highly advisable to add a corresponding unit test (under /test/unit, and under corresponding module). Fabric uses [QUnit](http://qunitjs.com/) for unit tests. You can run entire test suite like so (from within Fabric's root directory):
 
 ```sh
