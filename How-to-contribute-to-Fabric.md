@@ -82,4 +82,5 @@ Fabric uses [JSDoc](http://usejsdoc.org/)-style documentation, right in the code
 [Fabric.js file](https://github.com/fabric/fabric.js/blob/master/dist/fabric.js)
 
 
+---
 **Checkout the [CONTRIBUTING Guide](https://github.com/fabricjs/fabric.js/blob/master/CONTRIBUTING.md)**
