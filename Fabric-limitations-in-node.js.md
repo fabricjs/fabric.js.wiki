@@ -2,4 +2,3 @@
 - Text rendering is slightly different from browser (due to [node-canvas specifics](https://github.com/LearnBoost/node-canvas/issues/331))
 - Text offsets could be wrong for center/right -aligned text (due to [node-canvas bug](https://github.com/LearnBoost/node-canvas/issues/333))
 - Image given has not completed loading (due to [node-canvas bug](https://github.com/LearnBoost/node-canvas/issues/XXX))
-- Possible memory issues — https://github.com/kangax/fabric.js/issues/1997
