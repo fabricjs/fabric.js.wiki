@@ -6,6 +6,6 @@ Some of the things that make fabric fast are:
 
 - Using **prototypal inheritance** to implement object hierarchy in order to stay memory efficient, since we can be dealing with hundreds of thousands of "instances". 
 
-- Keeping **underlying code simple** and using as little abstraction as possible (e.g. avoiding array extras in frequently-executed paths).
-
 - **Static canvases** for cases when interactivity is not needed (lighter version which consumes less memory and is more efficient overall).
+
+- **Object Caching**
