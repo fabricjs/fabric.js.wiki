@@ -22,11 +22,12 @@ You can always set `strokeWidth` to `0`.
 
 - **Blurry Visuals**: retina scaling\
 Objects need a reference to `Canvas` for proper rendering. 
-Without the reference objects can't access the retina scaling value ([device pixel ratio]("https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio#correcting_resolution_in_a_canvas")), resulting in bad resolution.
+Without the reference objects can't access the retina scaling value ([device pixel ratio](https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio#correcting_resolution_in_a_canvas)), resulting in bad resolution.
 This usually happens when an object is a child of a custom object. Fix it by propagating `canvas` in the parent's `_set` method **OR** better off, use `Group`.
 
 - **Object position in Group**\
 An object in a group will relate to the group's center as (0, 0).
 Read more about `Group`
 
-- When trying to change the value in a textbox on mobile, users need to double-tap in the same spot to enter edit mode - otherwise it just moves the textbox.
+- **Editing Textbox on Mobile**: `dblclick`\
+ When trying to edit a textbox on mobile, users need to double-tap the same spot to enter edit mode - otherwise it just moves it around.
