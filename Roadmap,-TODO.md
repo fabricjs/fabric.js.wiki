@@ -8,7 +8,6 @@
 - [x] Curved text
 - [x] Text word-spacing
 - [x] Letter-spacing
-- [ ] Stamp tool [like here](https://sketch.io/sketchpad/)
 - [ ] WebGL renderer
 - [x] Color animation
 - [x] [semver](http://semver.org/)
