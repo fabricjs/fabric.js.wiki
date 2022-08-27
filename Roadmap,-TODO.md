@@ -1,14 +1,15 @@
-- [X] Object cache (for performance)
-- [X] WebGL filtering for images ( contributed by shutterstock )
 - [ ] Filtering for normal objects
-- [x] Promises
-- [x] Object skewing
 - [ ] Support for multiple layers (for performance)
 - [ ] Support for re-rendering only changed part of a screen (for performance)
+- [ ] WebGL renderer
+
+- [X] Object cache (for performance)
+- [X] WebGL filtering for images ( contributed by shutterstock )
+- [x] Promises
+- [x] Object skewing
 - [x] Curved text
 - [x] Text word-spacing
 - [x] Letter-spacing
-- [ ] WebGL renderer
 - [x] Color animation
 - [x] [semver](http://semver.org/)
 - [x] Correct path bounding box
