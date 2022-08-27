@@ -18,5 +18,3 @@
 1. Tweet about release
 
 1. Write about release on Google Group
-
-1. Update cdnjs link on fabricjs.com
