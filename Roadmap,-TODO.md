@@ -2,7 +2,6 @@
 - [ ] Support for multiple layers (for performance)
 - [ ] Support for re-rendering only changed part of a screen (for performance)
 - [ ] WebGL renderer
-
 - [X] Object cache (for performance)
 - [X] WebGL filtering for images ( contributed by shutterstock )
 - [x] Promises
