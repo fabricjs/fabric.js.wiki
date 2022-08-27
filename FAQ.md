@@ -37,12 +37,10 @@ After changing any property that affects the position of the object's controls, 
 
 ## How can I change background color of canvas area?
 
-Using "backgroundColor" property of `fabric.Element` instance.
-
 ```javascript
 canvas.backgroundColor = 'red';
 // or
-canvas.backgroundColor = rgba(0, 255, 0, 0.5);
+canvas.backgroundColor = 'rgba(0, 255, 0, 0.5)';
 ```
 
 ## How can I remove objects from canvas?
@@ -54,7 +52,7 @@ canvas.remove(myRect);
 
 ## My text is not displayed. What could be the problem?
 
-It's likely that font file was not included. See wiki article on [how to render text](/wiki/How-to-render-text).
+It's likely that font file was not included. See wiki article on [how to render text](/fabricjs/fabric.js//wiki/How-to-render-text).
 
 ## How do I disable global canvas selection?
 
