@@ -29,5 +29,8 @@ This usually happens when an object is a child of a custom object. Fix it by pro
 An object in a group will relate to the group's center as (0, 0).
 Read more about `Group`
 
+- **Text BBOX is off**\
+Make sure fonts have loaded before you create the `Text` object. Fabric needs the font to calculation the bounding box and character positions.
+
 - **Editing Textbox on Mobile**: `dblclick`\
  When trying to edit a textbox on mobile, users need to double-tap the same spot to enter edit mode - otherwise it just moves it around.
