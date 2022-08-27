@@ -26,7 +26,7 @@ You can always set `strokeWidth` to `0`.
 - **Blurry visuals**: retina scaling\
 Objects need a reference to `Canvas` for proper rendering. 
 Without the reference objects can't access the retina scaling value ([device pixel ratio](https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio#correcting_resolution_in_a_canvas)), resulting in bad resolution.
-This usually happens when an object is a child of a custom object. Fix it by propagating `canvas` in the parent's `_set` method **OR** better off, use `Group`.
+This usually happens when an object is a child of a custom object. Fix it by propagating `canvas` to the object in the parent's `_set` method **OR** better off, use `Group`, it is designed especially for building custom objects.
 
 - **Object position in Group**\
 An object in a group will relate to the group's center as (0, 0).
