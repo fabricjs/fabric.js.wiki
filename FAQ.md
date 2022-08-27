@@ -30,8 +30,6 @@ An object's properties can be changed using the `fabric.Object#set` method.
 ```javascript
 // properties can be set individually
 obj.set('width', 100);
-// or chained together
-obj.set('width', 100).set('height', 50);
 // or passed as an object with several properties
 obj.set({ width: 100, height: 50, fill: 'red' });
 ```
