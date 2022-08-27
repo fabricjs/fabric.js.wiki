@@ -2,6 +2,9 @@
 `new fabric.Canvas('foo')` wraps `<canvas id="foo">` element with a `<div>` one, and adds another (absolutely positioned) canvas element on top of the existing canvas (the one with id="foo"). This only happens for dynamic canvases (`fabric.Canvas`), not static ones (`fabric.StaticCanvas`).\
 See [[How fabric canvas layering works]].
 
+- **Crazier fabric**\
+Make sure you are not sharing an object (such as a `clipPath` between render agents (`Canvas`/`Object`)
+
 - **Object is NOT selectable**: `setCoords()`\
 When the clickable area of an object and its controls doesn't match the object's position, you probably need to call `object.setCoords()`. This recalculates the object's coordinates that are used to detect its control positions. See [When to call setCoords](/fabricjs/fabric.js/wiki/When-to-call-setCoords).
 
