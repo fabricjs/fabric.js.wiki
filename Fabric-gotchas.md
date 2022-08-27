@@ -5,7 +5,7 @@ See [[How fabric canvas layering works]].
 - **Object is NOT selectable**: `setCoords()`\
 When the clickable area of an object and its controls doesn't match the object's position, you probably need to call `object.setCoords()`. This recalculates the object's coordinates that are used to detect its control positions. See [When to call setCoords](/fabricjs/fabric.js/wiki/When-to-call-setCoords).
 
-- **Visuals don't update**: [Object Caching](http://fabricjs.com/fabric-object-caching)\
+- **Visuals NOT updating**: [Object Caching](http://fabricjs.com/fabric-object-caching)\
 Consider marking the object as `dirty` before rendering.
 
 - **Wrong position after loading from JSON**: increase `NUM_FRACTION_DIGITS`\
@@ -20,7 +20,7 @@ Take this under consideration when positioning objects at an exact position.
 This is to comply with SVG behavior.
 You can always set `strokeWidth` to `0`.
 
-- **Blurry Visuals**: retina scaling\
+- **Blurry visuals**: retina scaling\
 Objects need a reference to `Canvas` for proper rendering. 
 Without the reference objects can't access the retina scaling value ([device pixel ratio](https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio#correcting_resolution_in_a_canvas)), resulting in bad resolution.
 This usually happens when an object is a child of a custom object. Fix it by propagating `canvas` in the parent's `_set` method **OR** better off, use `Group`.
