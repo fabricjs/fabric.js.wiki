@@ -52,7 +52,7 @@ canvas.remove(myRect);
 
 ## My text is not displayed. What could be the problem?
 
-It's likely that font file was not included. See wiki article on [how to render text](/fabricjs/fabric.js//wiki/How-to-render-text).
+It's likely that font file was not included. See wiki article on [how to render text](/fabricjs/fabric.js/wiki/How-to-render-text).
 
 ## How do I disable global canvas selection?
 
