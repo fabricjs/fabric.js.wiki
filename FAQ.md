@@ -45,52 +45,16 @@ canvas.backgroundColor = 'red';
 canvas.backgroundColor = rgba(0, 255, 0, 0.5);
 ```
 
-## How can I clip the canvas area?
-
-As of version 2.4.0, clipping is performed using the new `clipPath` property, which is covered in-depth in the 4-part [ClipPath Guide](http://fabricjs.com/clippath-part1). For versions prior to 2.4.0, the `clipTo` property can be used as follows:
-
-```javascript
-canvas.clipTo = function(ctx) {
-  ctx.arc(0, 0, 60, 0, Math.PI*2, true);
-};
-// or passing to fabric.Element options
-new fabric.Element('myCanvas', {
-  clipTo: function(ctx) {
-    ctx.arc(0, 0, 60, 0, Math.PI*2, true);
-  }
-});
-```
-
 ## How can I remove objects from canvas?
-
-You can remove all objects on canvas using "shortcut" method `clear()` of `fabric.Element` instance:
 
 ```javascript
 canvas.clear(); // removes all objects and redraws a canvas area
-```
-
-You can remove individual objects using `remove()` method of `fabric.Element` instance. Note that `remove` accepts a reference to an object in question.
-
-```javascript
 canvas.remove(myRect);
-```
-
-## How can I remove group from canvas?
-
-To remove a group, walk through each object in a group and manually remove it from canvas.
-
-```js
-if (canvas.getActiveGroup()) {
-  canvas.getActiveGroup().forEachObject(function(a) {
-    canvas.remove(a);
-  });
-  canvas.discardActiveGroup();
-}
 ```
 
 ## My text is not displayed. What could be the problem?
 
-It's likely that font file was not included. See wiki article on [how to render text](https://github.com/kangax/fabric.js/wiki/How-to-render-text).
+It's likely that font file was not included. See wiki article on [how to render text](/wiki/How-to-render-text).
 
 ## How do I disable global canvas selection?
 
