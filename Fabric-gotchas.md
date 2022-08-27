@@ -30,7 +30,7 @@ An object in a group will relate to the group's center as (0, 0).
 Read more about `Group`
 
 - **Text BBOX is off**\
-Make sure fonts have loaded before you create the `Text` object. Fabric needs the font to calculation the bounding box and character positions.
+Make sure fonts have loaded before you create the `Text` object. Fabric needs the font to calculate the position and bounding box of the characters. Doing so prior to loading the font will lead to a bad calculation using a fallback font.
 
 - **Editing Textbox on Mobile**: `dblclick`\
  When trying to edit a textbox on mobile, users need to double-tap the same spot to enter edit mode - otherwise it just moves it around.
