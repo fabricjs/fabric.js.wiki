@@ -5,8 +5,6 @@ Welcome to the fabric.js wiki!
 * [[When to use Fabric]]
 * [[FAQ]]
 * [[Roadmap, TODO]]
-* [[Focus on speed]]
-* [[Fabric limitations in Node.js]]
 * [[How fabric canvas layering works]]
 * [[Working with events]]
 * [[Working with gradients]]
