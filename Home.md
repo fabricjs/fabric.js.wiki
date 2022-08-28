@@ -1,5 +1,8 @@
-## [08/2022] The wiki will be shut down once we publish the new website
+
+### [08/2022] The wiki will be shut down once we publish the new website
+
 ---
+
 
 Welcome to the fabric.js wiki!
 
