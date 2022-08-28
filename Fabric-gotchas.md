@@ -1,1 +1,1 @@
-MOVED to [GOTCHAS.md](https://github.com/fabricjs/fabric.js/blob/master/README.md)
+MOVED to [GOTCHAS.md](https://github.com/fabricjs/fabric.js/blob/master/GOTCHAS.md)
